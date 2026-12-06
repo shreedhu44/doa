@@ -1,0 +1,182 @@
+{
+ "f0_H30": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 1,
+  "outside_after": 0,
+  "min_max_after": [
+   7.781040191650391,
+   99.3010025024414
+  ],
+  "MAE_before": 3.315724230405238,
+  "MAE_before_clipped_output": 3.2987704916427525,
+  "MAE_after": 3.2972606491650778
+ },
+ "f0_H60": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 5,
+  "outside_after": 3,
+  "min_max_after": [
+   9.98358154296875,
+   104.08905792236328
+  ],
+  "MAE_before": 3.6445484272917112,
+  "MAE_before_clipped_output": 3.6167088039040567,
+  "MAE_after": 3.6154899771650633
+ },
+ "f0_H120": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 5,
+  "outside_after": 3,
+  "min_max_after": [
+   10.29934310913086,
+   106.41534423828125
+  ],
+  "MAE_before": 4.571035591592743,
+  "MAE_before_clipped_output": 4.544617732347024,
+  "MAE_after": 4.543250958909736
+ },
+ "f1_H30": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 1,
+  "outside_after": 1,
+  "min_max_after": [
+   5.768093109130859,
+   100.28858184814453
+  ],
+  "MAE_before": 3.277181632792556,
+  "MAE_before_clipped_output": 3.277176818842764,
+  "MAE_after": 3.276628711141991
+ },
+ "f1_H60": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 5,
+  "outside_after": 5,
+  "min_max_after": [
+   4.6076507568359375,
+   103.30936431884766
+  ],
+  "MAE_before": 3.6354248624295,
+  "MAE_before_clipped_output": 3.635326462313533,
+  "MAE_after": 3.6353018760492404
+ },
+ "f1_H120": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 1,
+  "outside_after": 1,
+  "min_max_after": [
+   7.167060852050781,
+   102.1075210571289
+  ],
+  "MAE_before": 4.603445195638816,
+  "MAE_before_clipped_output": 4.6034100280868016,
+  "MAE_after": 4.6034682861487894
+ },
+ "f2_H30": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 11,
+  "outside_after": 8,
+  "min_max_after": [
+   4.226543426513672,
+   101.71548461914062
+  ],
+  "MAE_before": 3.7707556849100583,
+  "MAE_before_clipped_output": 3.2585844629844996,
+  "MAE_after": 3.256017817667242
+ },
+ "f2_H60": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 3,
+  "outside_after": 0,
+  "min_max_after": [
+   4.057689666748047,
+   98.69475555419922
+  ],
+  "MAE_before": 3.979402535024285,
+  "MAE_before_clipped_output": 3.627100606313348,
+  "MAE_after": 3.6244623472044863
+ },
+ "f2_H120": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 4,
+  "outside_after": 1,
+  "min_max_after": [
+   7.006195068359375,
+   100.57404327392578
+  ],
+  "MAE_before": 4.8141646119825845,
+  "MAE_before_clipped_output": 4.682438704479809,
+  "MAE_after": 4.6801016764842025
+ },
+ "f3_H30": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 12,
+  "outside_after": 12,
+  "min_max_after": [
+   4.5747222900390625,
+   103.55093383789062
+  ],
+  "MAE_before": 3.298231771189205,
+  "MAE_before_clipped_output": 3.298020003194746,
+  "MAE_after": 3.29812194735279
+ },
+ "f3_H60": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 1,
+  "outside_after": 1,
+  "min_max_after": [
+   3.6053237915039062,
+   101.0230941772461
+  ],
+  "MAE_before": 3.629298044654727,
+  "MAE_before_clipped_output": 3.629280993085106,
+  "MAE_after": 3.629070057714979
+ },
+ "f3_H120": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 0,
+  "outside_after": 0,
+  "min_max_after": [
+   6.840518951416016,
+   98.66703033447266
+  ],
+  "MAE_before": 4.644310908077855,
+  "MAE_before_clipped_output": 4.644310908077855,
+  "MAE_after": 4.644304687399938
+ },
+ "f4_H30": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 8,
+  "outside_after": 8,
+  "min_max_after": [
+   2.8922576904296875,
+   103.92230987548828
+  ],
+  "MAE_before": 3.314288170959137,
+  "MAE_before_clipped_output": 3.314080373426129,
+  "MAE_after": 3.3140140519539383
+ },
+ "f4_H60": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 5,
+  "outside_after": 5,
+  "min_max_after": [
+   5.4239501953125,
+   104.8449935913086
+  ],
+  "MAE_before": 3.674970619971057,
+  "MAE_before_clipped_output": 3.6747846028710405,
+  "MAE_after": 3.674770106608172
+ },
+ "f4_H120": {
+  "check_max_diff_to_saved": 0.0,
+  "outside_before": 1,
+  "outside_after": 1,
+  "min_max_after": [
+   5.2176971435546875,
+   100.1686019897461
+  ],
+  "MAE_before": 4.677972299516602,
+  "MAE_before_clipped_output": 4.677969486060401,
+  "MAE_after": 4.677989375422292
+ }
+}

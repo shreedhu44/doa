@@ -1,9 +1,14 @@
-"""Offline versus streaming inputs: rebuild the inputs with every record after the forecast origin removed and
-compare inputs and forecasts. --negative-control adds a non-causal filter, which the test must detect.
+"""Offline versus streaming inputs at all horizons.
 
-    python scripts/replay_test.py [--cases 20] [--origins 10] [--negative-control]"""
+For every tested origin the inputs are rebuilt from a copy of the raw recording without any record of the origin second
+or later, and inputs, forecasts and quantiles are compared with those built from the whole recording. Origins are chosen
+to cover the regular 10-s grid, the first complete window, 20 consecutive seconds (bin boundaries) and BIS dropouts of at
+least 60 s (inside, at the end and 30 s after). --negative-control adds a non-causal filter, which the test must detect.
+
+    python scripts/replay_test.py [--cases 10] [--case-ids 12 34 ...] [--negative-control]"""
 import argparse
 import copy
+import json
 import sys
 
 import _path  # noqa: F401
@@ -18,6 +23,7 @@ from doa.features import assemble_channels, valid_windows
 from doa.training import DEV, load_network
 
 TRACKS = list(dict.fromkeys([C.TRACK_BIS, C.TRACK_SQI, C.TRACK_EEG] + [t for tracks, _ in C.NUMERIC for t in tracks]))
+USED = [c for g in ("bis", "drug") for c in C.GROUPS[g]]           # numeric channels read by the proposed model
 
 
 def open_recording(caseid):
@@ -25,7 +31,7 @@ def open_recording(caseid):
     return vitaldb.VitalFile(f"{api.api_url}/{api.DATASET_VERSION}/{caseid}.vital", TRACKS)
 
 
-def channels(recording, noncausal):
+def channels(recording, noncausal=False):
     c = assemble_channels(recording.to_numpy)
     if noncausal:
         b, a = butter(2, 0.05)
@@ -52,35 +58,76 @@ def withhold_after(recording, end):
     return r
 
 
-def main(n_cases, n_origins, noncausal):
+def dropouts(bis, min_len=60):
+    """(first, last + 1) rows of runs without a valid BIS that last at least min_len seconds."""
+    bad = np.r_[False, np.isnan(bis) | (bis < C.BIS_RANGE[0]) | (bis > C.BIS_RANGE[1]), False]
+    edge = np.flatnonzero(np.diff(bad.astype(int)))
+    return [(a, b) for a, b in zip(edge[::2], edge[1::2]) if b - a >= min_len]
+
+
+def origins(full, rng):
+    """Window ends e (the window holds rows e - W .. e - 1) with the reason for testing them."""
+    T, out = len(full["bis"]), {}
+    starts = valid_windows(full["bis"], full["sqi"])[0]
+    if len(starts):
+        for a in starts[np.unique(np.linspace(0, len(starts) - 1, 6).round().astype(int))]:
+            out[int(a) + C.W] = "grid"
+        a = int(rng.choice(starts)) + C.W
+        for e in range(a, min(a + 20, T)):
+            out.setdefault(e, "consecutive seconds")
+    out.setdefault(C.W, "first window")
+    for a, b in dropouts(full["bis"])[:4]:
+        for e in (a + 30, b, b + 30):
+            if C.W <= e <= T:
+                out[int(e)] = "dropout"
+    return dict(sorted(out.items()))
+
+
+def main(case_ids, noncausal):
     d = load_arrays()
     s = channel_stats(d, make_split(d)[1], "fixed")
-    net, ck = load_network("proposed_H60_s0")
+    nets = {H: load_network(f"proposed_H{H}_s0") for H in C.HORIZONS}
+    x = lambda v, m, sd: torch.from_numpy(((v - m) / sd)[None].astype(np.float32)).to(DEV)
 
-    def forecast(c, a, b):
-        x = lambda v, m, sd: torch.from_numpy(((v[a:b] - m) / sd)[None].astype(np.float32)).to(DEV)
-        with torch.no_grad():
-            y, _, q = net(x(c["eeg"], s["emu"], s["esd"]), x(c["num"], s["nmu"], s["nsd"]))
-        return torch.cat([y, q.ravel()]).cpu().numpy() * ck["scale"][1] + ck["scale"][0]
+    def forecasts(c, a, b):
+        out = []
+        for net, ck in nets.values():
+            with torch.no_grad():
+                y, _, q = net(x(c["eeg"][a:b], s["emu"], s["esd"]), x(c["num"][a:b], s["nmu"], s["nsd"]))
+            out.append(torch.cat([y, q.ravel()]).cpu().numpy() * ck["scale"][1] + ck["scale"][0])
+        return np.concatenate(out)
 
-    test = sorted(c for c, (_, p) in cohort().items() if p == "test")
-    worst_in = worst_out = 0.0
-    for c in sorted(np.random.default_rng(1).choice(test, n_cases, replace=False).tolist()):
+    rng, rows = np.random.default_rng(0), []
+    for c in case_ids:
         rec = open_recording(c)
         full = channels(rec, noncausal)
-        starts = valid_windows(full["bis"], full["sqi"])[0]
-        for a in starts[np.unique(np.linspace(0, len(starts) - 1, n_origins).round().astype(int))]:
-            b = int(a) + C.W
-            part = channels(withhold_after(rec, b), noncausal)
-            worst_in = max([worst_in] + [float(np.max(np.abs(full[k][a:b] - part[k][a:b]))) for k in ("num", "eeg")])
-            worst_out = max(worst_out, float(np.max(np.abs(forecast(full, a, b) - forecast(part, a, b)))))
-        print(f"case {c}: largest input difference {worst_in:.3g}, largest forecast difference {worst_out:.3g}", flush=True)
+        both = [name for tracks, name in C.NUMERIC if len(tracks) > 1 and all(t in rec.trks for t in tracks)]
+        second = [name for tracks, name in C.NUMERIC if len(tracks) > 1 and tracks[0] not in rec.trks and tracks[1] in rec.trks]
+        for e, why in origins(full, rng).items():
+            part = channels(withhold_after(rec, e), noncausal)
+            a = e - C.W
+            diff = np.abs(full["num"][a:e] - part["num"][a:e]).max(0)
+            rows.append({"case": int(c), "origin": int(e), "kind": why, "both_tracks": both, "second_track": second,
+                         "input_used": float(max(diff[USED].max(), np.abs(full["eeg"][a:e] - part["eeg"][a:e]).max())),
+                         "input_other": float(np.delete(diff, USED).max()),
+                         "forecast": float(np.abs(forecasts(full, a, e) - forecasts(part, a, e)).max())})
+        mine = [r for r in rows if r["case"] == c]
+        print(f"case {c}: {len(mine)} origins, largest difference in inputs {max(r['input_used'] for r in mine):.3g}, "
+              f"in unused channels {max(r['input_other'] for r in mine):.3g}, in forecasts {max(r['forecast'] for r in mine):.3g}", flush=True)
+    name = "results_replay_negative_control.json" if noncausal else "results_replay.json"
+    (C.RUNS / name).write_text(json.dumps(rows, indent=1))
+    for kind in sorted({r["kind"] for r in rows}):
+        k = [r for r in rows if r["kind"] == kind]
+        print(f"{kind}: {len(k)} origins in {len({r['case'] for r in k})} cases, largest input difference "
+              f"{max(r['input_used'] for r in k):.3g}, largest forecast difference {max(r['forecast'] for r in k):.3g}")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cases", type=int, default=20)
-    ap.add_argument("--origins", type=int, default=10)
+    ap.add_argument("--cases", type=int, default=10)
+    ap.add_argument("--case-ids", type=int, nargs="*")
     ap.add_argument("--negative-control", action="store_true")
     a = ap.parse_args()
-    main(a.cases, a.origins, a.negative_control)
+    test = sorted(c for c, (_, p) in cohort().items() if p == "test")
+    ids = a.case_ids or sorted(np.random.default_rng(1).choice(test, a.cases, replace=False).tolist())
+    main(ids, a.negative_control)

@@ -1,0 +1,17 @@
+﻿"Excursion, forecast",Proposed minus,"Sensitivity, points (95% CI)",Precision (95% CI),False alarms per hour (95% CI),"Median lead on jointly anticipated excursions, s"
+"Too light, 60 s, 2 per hour",Current BIS,10.3 (7.8 to 12.9),0.018 (0.006 to 0.029),−0.01 (−0.10 to 0.07),140 against 84
+,BIS-history-only GRU,10.5 (8.3 to 12.6),0.034 (0.024 to 0.043),−0.03 (−0.08 to 0.03),140 against 112
+,Adapted AnesNet,2.5 (1.3 to 3.7),0.009 (0.004 to 0.015),−0.03 (−0.07 to 0.00),138 against 127
+,XGBoost,2.3 (0.7 to 3.9),0.003 (−0.005 to 0.010),−0.01 (−0.06 to 0.03),140 against 140
+"Too light, 120 s, 2 per hour",Current BIS,10.8 (8.2 to 13.5),0.017 (0.005 to 0.029),−0.02 (−0.11 to 0.07),150 against 90
+,BIS-history-only GRU,10.6 (8.4 to 12.8),0.032 (0.023 to 0.041),−0.01 (−0.08 to 0.06),150 against 120
+,Adapted AnesNet,2.7 (1.6 to 3.8),0.013 (0.008 to 0.019),−0.06 (−0.11 to −0.02),150 against 140
+,XGBoost,4.2 (2.6 to 5.7),0.003 (−0.004 to 0.010),0.04 (−0.01 to 0.10),150 against 150
+"Too deep, 60 s, 8 per hour",Current BIS,−6.0 (−8.1 to −4.0),−0.026 (−0.036 to −0.017),−0.46 (−0.82 to −0.11),140 against 100
+,BIS-history-only GRU,6.4 (5.4 to 7.5),0.032 (0.027 to 0.036),0.01 (−0.08 to 0.11),130 against 130
+,Adapted AnesNet,−0.2 (−0.9 to 0.6),0.007 (0.003 to 0.010),−0.21 (−0.28 to −0.15),130 against 130
+,XGBoost,−3.4 (−4.4 to −2.4),−0.014 (−0.018 to −0.009),−0.24 (−0.33 to −0.15),130 against 130
+"Too deep, 120 s, 8 per hour",Current BIS,−0.2 (−2.5 to 2.0),−0.009 (−0.020 to 0.001),−0.26 (−0.62 to 0.12),140 against 100
+,BIS-history-only GRU,11.4 (10.0 to 12.7),0.045 (0.039 to 0.051),0.22 (0.10 to 0.34),130 against 130
+,Adapted AnesNet,0.4 (−0.4 to 1.3),0.011 (0.007 to 0.014),−0.18 (−0.26 to −0.10),130 against 130
+,XGBoost,0.8 (−0.2 to 1.8),−0.002 (−0.007 to 0.003),0.01 (−0.08 to 0.11),132 against 134

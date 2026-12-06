@@ -1,7 +1,10 @@
 """Tune and train the proposed forecaster, its input variants and the network baselines.
 
     python scripts/train_networks.py --stage main    # fixed split, five seeds
-    python scripts/train_networks.py --stage cv      # five-fold patient-grouped cross-validation"""
+    python scripts/train_networks.py --stage cv      # five-fold patient-grouped cross-validation
+    python scripts/train_networks.py --stage compact # adapted AnesNet on the inputs of the proposed model
+    python scripts/train_networks.py --stage clip    # proposed model with clipped inputs (sensitivity analysis)
+    python scripts/train_networks.py --stage nested  # cross-validation with the selection repeated in every fold"""
 import argparse
 import json
 
@@ -74,7 +77,53 @@ def cv_stage(d):
                 train(store, d, split, cfg, f"cv_{name}_f{f}_H{H}")
 
 
+def compact_stage(d):
+    split, cases = make_split(d)
+    store = WindowStore(d, channel_stats(d, cases, "fixed"))
+    inputs = C.INPUTS["proposed"]
+    best = tune(store, d, split, "anesnet_compact", "anesnet", inputs, ANESNET_GRID)
+    for seed in C.SEEDS:
+        for H in C.HORIZONS:
+            cfg = {"kind": "anesnet", "inputs": inputs, "H": H, "seed": seed, **best[str(H)]}
+            train(store, d, split, cfg, f"anesnet_compact_H{H}_s{seed}")
+
+
+def clip_stage(d):
+    """Sensitivity analysis: proposed model with the numeric inputs clipped to the training range before standardization."""
+    split, cases = make_split(d)
+    store = WindowStore(d, channel_stats(d, cases, "fixed", clip=True))
+    gru = json.loads((C.RUNS / "tuned_gru.json").read_text())
+    for seed in C.SEEDS:
+        for H in C.HORIZONS:
+            cfg = {"kind": "gru", "inputs": C.INPUTS["proposed"], "H": H, "seed": seed, **gru[str(H)], "gaps": True}
+            train(store, d, split, cfg, f"clip_proposed_H{H}_s{seed}")
+
+
+def nested_stage(d):
+    """Hyperparameters, gap augmentation and checkpoint are selected on the validation patients of each fold,
+    so no patient of a test fold takes part in any choice made for that fold."""
+    I, store = C.INPUTS, None
+    for kinds in (("gru", "bis", "variants"), ("anesnet",)):
+        for f in range(C.FOLDS):
+            split, cases = make_split(d, f)
+            stats = channel_stats(d, cases, f"fold{f}")
+            if store is None:
+                store = WindowStore(d, stats)
+            store.set_stats(stats)
+            if "anesnet" in kinds:
+                tune(store, d, split, f"nested{f}_anesnet", "anesnet", I["all"], ANESNET_GRID)
+                continue
+            gru = tune(store, d, split, f"nested{f}_gru", "gru", I["proposed"], GRID)
+            tune(store, d, split, f"nested{f}_bis", "gru", I["bis"], GRID)
+            for H in C.HORIZONS:
+                for name, inputs, gaps in (("gaps", "proposed", True), ("bis_eeg", "bis_eeg", False),
+                                           ("bis_drug", "bis_drug", False), ("all", "all", False)):
+                    cfg = {"kind": "gru", "inputs": I[inputs], "H": H, "seed": 0, **gru[str(H)], "gaps": gaps}
+                    train(store, d, split, cfg, f"nested{f}_{name}_H{H}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", choices=["main", "cv"], default="main")
-    {"main": main_stage, "cv": cv_stage}[ap.parse_args().stage](load_arrays())
+    ap.add_argument("--stage", choices=["main", "cv", "compact", "clip", "nested"], default="main")
+    stages = {"main": main_stage, "cv": cv_stage, "compact": compact_stage, "clip": clip_stage, "nested": nested_stage}
+    stages[ap.parse_args().stage](load_arrays())

@@ -1,0 +1,2574 @@
+{
+ "main | light": {
+  "new": 1887,
+  "all": 3011,
+  "at_risk_hours": 1793.6722222222222,
+  "30 s, 1/h": {
+   "current": {
+    "sensitivity": 0.3465818759936407,
+    "precision": 0.2731918238993711,
+    "false_alarms_per_hour": 1.0308460916617368,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.2750397456279809,
+    "precision": 0.22129177809895212,
+    "false_alarms_per_hour": 0.9847953143922616,
+    "median_lead": 102.0
+   },
+   "anesnet": {
+    "sensitivity": 0.3703232644409115,
+    "precision": 0.28617459354273667,
+    "false_alarms_per_hour": 0.9924890277859513,
+    "median_lead": 80.0
+   },
+   "xgb": {
+    "sensitivity": 0.4239533651298357,
+    "precision": 0.3333565132866491,
+    "false_alarms_per_hour": 0.9632752175084635,
+    "median_lead": 90.0
+   },
+   "proposed": {
+    "sensitivity": 0.43243243243243246,
+    "precision": 0.31517025515173525,
+    "false_alarms_per_hour": 1.010998541167871,
+    "median_lead": 80.0,
+    "sensitivity_minus_current": [
+     0.08585055643879175,
+     0.058310835191640153,
+     0.11513669056270145
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.15739268680445156,
+     0.1346432883037361,
+     0.18064291373001196
+    ],
+    "sensitivity_minus_anesnet": [
+     0.06210916799152094,
+     0.047316857810864976,
+     0.07657254575722411
+    ],
+    "sensitivity_minus_xgb": [
+     0.008479067302596732,
+     -0.010646254107742868,
+     0.028159841151650506
+    ]
+   }
+  },
+  "30 s, 2/h": {
+   "current": {
+    "sensitivity": 0.6603073661897191,
+    "precision": 0.27500501102425334,
+    "false_alarms_per_hour": 2.016533430795296,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.6581875993640699,
+    "precision": 0.25983625763622104,
+    "false_alarms_per_hour": 2.0242271441889854,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7160572337042925,
+    "precision": 0.2764744784128511,
+    "false_alarms_per_hour": 2.044855216331486,
+    "median_lead": 110.0
+   },
+   "xgb": {
+    "sensitivity": 0.713619501854796,
+    "precision": 0.29174601110135023,
+    "false_alarms_per_hour": 1.978733882382821,
+    "median_lead": 120.0
+   },
+   "proposed": {
+    "sensitivity": 0.762586115527292,
+    "precision": 0.2893408069151135,
+    "false_alarms_per_hour": 2.053998469929784,
+    "median_lead": 110.0,
+    "sensitivity_minus_current": [
+     0.10227874933757297,
+     0.08020090583736911,
+     0.12492563397481468
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.10439851616322215,
+     0.08577506323626678,
+     0.12213017100287826
+    ],
+    "sensitivity_minus_anesnet": [
+     0.046528881822999524,
+     0.03462268569413144,
+     0.058749638979923455
+    ],
+    "sensitivity_minus_xgb": [
+     0.048966613672496107,
+     0.03238158367312447,
+     0.06569207578754324
+    ]
+   }
+  },
+  "30 s, 4/h": {
+   "current": {
+    "sensitivity": 0.9077901430842608,
+    "precision": 0.20285467128027682,
+    "false_alarms_per_hour": 4.110003995527487,
+    "median_lead": 130.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.8961314255431903,
+    "precision": 0.19217236832062778,
+    "false_alarms_per_hour": 4.137099247044394,
+    "median_lead": 150.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9148913619501855,
+    "precision": 0.1911020432626612,
+    "false_alarms_per_hour": 4.1870526325570445,
+    "median_lead": 150.0
+   },
+   "xgb": {
+    "sensitivity": 0.9151033386327505,
+    "precision": 0.2003067343078468,
+    "false_alarms_per_hour": 4.032732352312605,
+    "median_lead": 150.0
+   },
+   "proposed": {
+    "sensitivity": 0.9293057763645999,
+    "precision": 0.19288255467912968,
+    "false_alarms_per_hour": 4.222510616023614,
+    "median_lead": 152.0,
+    "sensitivity_minus_current": [
+     0.02151563328033912,
+     0.011430077092905666,
+     0.03246633887105548
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.033174350821409626,
+     0.022959859793838747,
+     0.04450860506372429
+    ],
+    "sensitivity_minus_anesnet": [
+     0.014414414414414378,
+     0.007846740963767466,
+     0.021167115731740342
+    ],
+    "sensitivity_minus_xgb": [
+     0.014202437731849371,
+     0.006315505593904216,
+     0.022698607215647534
+    ]
+   }
+  },
+  "30 s, 8/h": {
+   "current": {
+    "sensitivity": 0.9803921568627451,
+    "precision": 0.11443641104658053,
+    "false_alarms_per_hour": 8.33095356825383,
+    "median_lead": 170.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.978060413354531,
+    "precision": 0.1106783057339277,
+    "false_alarms_per_hour": 8.406329658893457,
+    "median_lead": 180.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9790143084260731,
+    "precision": 0.11106529059191447,
+    "false_alarms_per_hour": 8.383694531083034,
+    "median_lead": 180.0
+   },
+   "xgb": {
+    "sensitivity": 0.983147853736089,
+    "precision": 0.11301420719674175,
+    "false_alarms_per_hour": 8.336305716701615,
+    "median_lead": 180.0
+   },
+   "proposed": {
+    "sensitivity": 0.9820879703232646,
+    "precision": 0.11050465154618112,
+    "false_alarms_per_hour": 8.462861726873175,
+    "median_lead": 180.0,
+    "sensitivity_minus_current": [
+     0.0016958134605195019,
+     -0.004397860736860996,
+     0.007515471925373036
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.004027556968733581,
+     -0.00032142315749353513,
+     0.008705685399159665
+    ],
+    "sensitivity_minus_anesnet": [
+     0.003073661897191493,
+     0.00010119173309401987,
+     0.006461868685140059
+    ],
+    "sensitivity_minus_xgb": [
+     -0.0010598834128244805,
+     -0.005605045563900358,
+     0.00294468925498012
+    ]
+   }
+  },
+  "30 s, threshold 60": {
+   "sensitivity": 0.1894011658717541,
+   "precision": 0.2852839823236404,
+   "false_alarms_per_hour": 0.5031019540916989,
+   "median_lead": 54.0
+  },
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.3465818759936407,
+    "precision": 0.2731918238993711,
+    "false_alarms_per_hour": 1.0308460916617368,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.2909379968203497,
+    "precision": 0.23777138389131477,
+    "false_alarms_per_hour": 0.9582575783386659,
+    "median_lead": 96.0
+   },
+   "anesnet": {
+    "sensitivity": 0.46210916799152085,
+    "precision": 0.32808495475992283,
+    "false_alarms_per_hour": 1.0065384174613843,
+    "median_lead": 86.0
+   },
+   "xgb": {
+    "sensitivity": 0.4710121886592475,
+    "precision": 0.36259726190511754,
+    "false_alarms_per_hour": 0.940305580420057,
+    "median_lead": 94.0
+   },
+   "proposed": {
+    "sensitivity": 0.4868044515103339,
+    "precision": 0.3421689139128483,
+    "false_alarms_per_hour": 1.0101065164265735,
+    "median_lead": 85.0,
+    "sensitivity_minus_current": [
+     0.1402225755166932,
+     0.10991770035815956,
+     0.17167055798309933
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.1958664546899842,
+     0.1687276674937965,
+     0.22143266085059976
+    ],
+    "sensitivity_minus_anesnet": [
+     0.02469528351881306,
+     0.009169208154882102,
+     0.04072413504999768
+    ],
+    "sensitivity_minus_xgb": [
+     0.015792262851086425,
+     -0.0034477799709925765,
+     0.0355247816502238
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.6603073661897191,
+    "precision": 0.27500501102425334,
+    "false_alarms_per_hour": 2.016533430795296,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.6586115527291998,
+    "precision": 0.2592455941568136,
+    "false_alarms_per_hour": 2.030582820470729,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7382087970323263,
+    "precision": 0.28374306716365094,
+    "false_alarms_per_hour": 2.037273006030459,
+    "median_lead": 124.0
+   },
+   "xgb": {
+    "sensitivity": 0.7404345521992581,
+    "precision": 0.2900441081718175,
+    "false_alarms_per_hour": 2.018763492648539,
+    "median_lead": 130.0
+   },
+   "proposed": {
+    "sensitivity": 0.7635400105988343,
+    "precision": 0.29277693842576447,
+    "false_alarms_per_hour": 2.004156587509795,
+    "median_lead": 130.0,
+    "sensitivity_minus_current": [
+     0.10323264440911517,
+     0.07826220209777959,
+     0.12883683982238883
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.10492845786963445,
+     0.08271243791955467,
+     0.12635444430349432
+    ],
+    "sensitivity_minus_anesnet": [
+     0.025331213566507915,
+     0.01327475715056665,
+     0.037384402262274345
+    ],
+    "sensitivity_minus_xgb": [
+     0.023105458399576118,
+     0.006963711272247857,
+     0.03938081569659748
+    ]
+   }
+  },
+  "60 s, 4/h": {
+   "current": {
+    "sensitivity": 0.9077901430842608,
+    "precision": 0.20285467128027682,
+    "false_alarms_per_hour": 4.110003995527487,
+    "median_lead": 130.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.8881822999470058,
+    "precision": 0.18963452953654203,
+    "false_alarms_per_hour": 4.153155692387746,
+    "median_lead": 150.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9163751987281399,
+    "precision": 0.1910114944130011,
+    "false_alarms_per_hour": 4.194634842858072,
+    "median_lead": 160.0
+   },
+   "xgb": {
+    "sensitivity": 0.9155272919978803,
+    "precision": 0.1918838394523256,
+    "false_alarms_per_hour": 4.189728706780937,
+    "median_lead": 160.0
+   },
+   "proposed": {
+    "sensitivity": 0.9204027556968735,
+    "precision": 0.1911844098892324,
+    "false_alarms_per_hour": 4.163302473820003,
+    "median_lead": 162.0,
+    "sensitivity_minus_current": [
+     0.012612612612612706,
+     0.00044267535886667245,
+     0.02531418439716311
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.03222045574986765,
+     0.02006087778445438,
+     0.04605908170522832
+    ],
+    "sensitivity_minus_anesnet": [
+     0.004027556968733581,
+     -0.002947668857838416,
+     0.011573352213964614
+    ],
+    "sensitivity_minus_xgb": [
+     0.0048754636989931655,
+     -0.003938614879563343,
+     0.01356301338232148
+    ]
+   }
+  },
+  "60 s, 8/h": {
+   "current": {
+    "sensitivity": 0.9803921568627451,
+    "precision": 0.11443641104658053,
+    "false_alarms_per_hour": 8.33095356825383,
+    "median_lead": 170.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.97413884472708,
+    "precision": 0.11029394593761618,
+    "false_alarms_per_hour": 8.416476440325713,
+    "median_lead": 180.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9779544250132485,
+    "precision": 0.11129147673814088,
+    "false_alarms_per_hour": 8.335748201238303,
+    "median_lead": 180.0
+   },
+   "xgb": {
+    "sensitivity": 0.9835718071012188,
+    "precision": 0.11294374409150316,
+    "false_alarms_per_hour": 8.317796203319695,
+    "median_lead": 180.0
+   },
+   "proposed": {
+    "sensitivity": 0.9783783783783783,
+    "precision": 0.11061304034937428,
+    "false_alarms_per_hour": 8.379234407376549,
+    "median_lead": 180.0,
+    "sensitivity_minus_current": [
+     -0.0020137784843667905,
+     -0.008905419448020762,
+     0.0045761622023809505
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.004239533651298255,
+     -0.000813960147481598,
+     0.00941866855292868
+    ],
+    "sensitivity_minus_anesnet": [
+     0.0004239533651297922,
+     -0.002993485357253095,
+     0.00399499189045866
+    ],
+    "sensitivity_minus_xgb": [
+     -0.005193428722840565,
+     -0.009597904901061048,
+     -0.0008927609059791754
+    ]
+   }
+  },
+  "60 s, threshold 60": {
+   "sensitivity": 0.2484366719660837,
+   "precision": 0.34278485463198244,
+   "false_alarms_per_hour": 0.5109071705780506,
+   "median_lead": 60.0
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.3465818759936407,
+    "precision": 0.2731918238993711,
+    "false_alarms_per_hour": 1.0308460916617368,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.3295177530471648,
+    "precision": 0.25136442142636106,
+    "false_alarms_per_hour": 1.0000712380869787,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4974032856385797,
+    "precision": 0.3505886459751381,
+    "false_alarms_per_hour": 0.9857988422262212,
+    "median_lead": 104.0
+   },
+   "xgb": {
+    "sensitivity": 0.50948595654478,
+    "precision": 0.36915325056354203,
+    "false_alarms_per_hour": 0.955023988651463,
+    "median_lead": 116.0
+   },
+   "proposed": {
+    "sensitivity": 0.5353471118177,
+    "precision": 0.3601427836241021,
+    "false_alarms_per_hour": 1.0192497700248715,
+    "median_lead": 110.0,
+    "sensitivity_minus_current": [
+     0.1887652358240593,
+     0.15681811467656465,
+     0.2205856787240426
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.2058293587705352,
+     0.17486428850089392,
+     0.23736777815365767
+    ],
+    "sensitivity_minus_anesnet": [
+     0.03794382617912029,
+     0.0204166230108407,
+     0.055015304279232236
+    ],
+    "sensitivity_minus_xgb": [
+     0.02586115527291999,
+     0.006098949474138136,
+     0.045729709721059636
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.6603073661897191,
+    "precision": 0.27500501102425334,
+    "false_alarms_per_hour": 2.016533430795296,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.6627450980392157,
+    "precision": 0.26013154878417905,
+    "false_alarms_per_hour": 2.0127423256447825,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7420243773184951,
+    "precision": 0.2790749595713605,
+    "false_alarms_per_hour": 2.061246170952825,
+    "median_lead": 138.0
+   },
+   "xgb": {
+    "sensitivity": 0.7268680445151033,
+    "precision": 0.28963791005810446,
+    "false_alarms_per_hour": 1.9556527422017524,
+    "median_lead": 149.0
+   },
+   "proposed": {
+    "sensitivity": 0.7686274509803921,
+    "precision": 0.29224858003663173,
+    "false_alarms_per_hour": 1.9985814328766867,
+    "median_lead": 140.0,
+    "sensitivity_minus_current": [
+     0.10832008479067301,
+     0.08239685446811468,
+     0.13498322016229816
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.10588235294117643,
+     0.08397228633289207,
+     0.12793097204369236
+    ],
+    "sensitivity_minus_anesnet": [
+     0.02660307366189696,
+     0.015562415429134297,
+     0.03767835878632937
+    ],
+    "sensitivity_minus_xgb": [
+     0.04175940646528875,
+     0.025528861898591784,
+     0.05684845176893886
+    ]
+   }
+  },
+  "120 s, 4/h": {
+   "current": {
+    "sensitivity": 0.9077901430842608,
+    "precision": 0.20285467128027682,
+    "false_alarms_per_hour": 4.110003995527487,
+    "median_lead": 130.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.8825649178590356,
+    "precision": 0.1863267612816002,
+    "false_alarms_per_hour": 4.183373030499194,
+    "median_lead": 150.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9053524112347642,
+    "precision": 0.1890653059464841,
+    "false_alarms_per_hour": 4.148584065588596,
+    "median_lead": 170.0
+   },
+   "xgb": {
+    "sensitivity": 0.8964493905670377,
+    "precision": 0.19156329714953096,
+    "false_alarms_per_hour": 4.09628911513004,
+    "median_lead": 170.0
+   },
+   "proposed": {
+    "sensitivity": 0.90344462109168,
+    "precision": 0.18948398697515526,
+    "false_alarms_per_hour": 4.123495869739609,
+    "median_lead": 170.0,
+    "sensitivity_minus_current": [
+     -0.004345521992580759,
+     -0.01733929169177211,
+     0.009564606907781844
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.02087970323264443,
+     0.007999897488467453,
+     0.03616052722944493
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.001907790143084176,
+     -0.00917464687168611,
+     0.005369605475040249
+    ],
+    "sensitivity_minus_xgb": [
+     0.0069952305246423485,
+     -0.002532628667123188,
+     0.01676257556049715
+    ]
+   }
+  },
+  "120 s, 8/h": {
+   "current": {
+    "sensitivity": 0.9803921568627451,
+    "precision": 0.11443641104658053,
+    "false_alarms_per_hour": 8.33095356825383,
+    "median_lead": 170.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.9695813460519345,
+    "precision": 0.11088376226273737,
+    "false_alarms_per_hour": 8.314228104354507,
+    "median_lead": 180.0
+   },
+   "anesnet": {
+    "sensitivity": 0.9772125066242714,
+    "precision": 0.11175893869025728,
+    "false_alarms_per_hour": 8.245319193089284,
+    "median_lead": 180.0
+   },
+   "xgb": {
+    "sensitivity": 0.9833598304186539,
+    "precision": 0.11263244947999954,
+    "false_alarms_per_hour": 8.31913424043164,
+    "median_lead": 180.0
+   },
+   "proposed": {
+    "sensitivity": 0.9731849496555378,
+    "precision": 0.11136707206631055,
+    "false_alarms_per_hour": 8.253458918853624,
+    "median_lead": 180.0,
+    "sensitivity_minus_current": [
+     -0.007207207207207245,
+     -0.015384822389666309,
+     0.00033120888613258234
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.0036036036036033448,
+     -0.0033661816156067945,
+     0.010673534072900141
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.004027556968733581,
+     -0.00791611298008498,
+     -0.0004986234705228118
+    ],
+    "sensitivity_minus_xgb": [
+     -0.010174880763116123,
+     -0.01525095201827875,
+     -0.005390514208038118
+    ]
+   }
+  },
+  "120 s, threshold 60": {
+   "sensitivity": 0.3300476947535771,
+   "precision": 0.39491078612802044,
+   "false_alarms_per_hour": 0.5435775767280656,
+   "median_lead": 80.0
+  }
+ },
+ "main | deep": {
+  "new": 5744,
+  "all": 9755,
+  "at_risk_hours": 1095.3444444444444,
+  "30 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.021483286908077992,
+    "precision": 0.13461465304745746,
+    "false_alarms_per_hour": 0.7168521317495257,
+    "median_lead": 93.0
+   },
+   "anesnet": {
+    "sensitivity": 0.03729108635097493,
+    "precision": 0.17994617652931288,
+    "false_alarms_per_hour": 0.8766192268286993,
+    "median_lead": 76.0
+   },
+   "xgb": {
+    "sensitivity": 0.03454038997214485,
+    "precision": 0.17285703877736433,
+    "false_alarms_per_hour": 0.8866617299479616,
+    "median_lead": 78.0
+   },
+   "proposed": {
+    "sensitivity": 0.033356545961002786,
+    "precision": 0.1643902607109162,
+    "false_alarms_per_hour": 0.8866617299479616,
+    "median_lead": 78.0,
+    "sensitivity_minus_current": [
+     0.033356545961002786,
+     0.028505232746869967,
+     0.03825342023724266
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.011873259052924794,
+     0.007507032497229595,
+     0.016218338770402924
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.003934540389972145,
+     -0.008041082035565542,
+     0.0003285975149390389
+    ],
+    "sensitivity_minus_xgb": [
+     -0.0011838440111420628,
+     -0.006030632752537194,
+     0.003342065650134185
+    ]
+   }
+  },
+  "30 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.050835654596100274,
+    "precision": 0.1459596454376379,
+    "false_alarms_per_hour": 1.5503798906482993,
+    "median_lead": 96.0
+   },
+   "anesnet": {
+    "sensitivity": 0.07931754874651811,
+    "precision": 0.1949806677024564,
+    "false_alarms_per_hour": 1.7041214838559153,
+    "median_lead": 84.0
+   },
+   "xgb": {
+    "sensitivity": 0.08262534818941505,
+    "precision": 0.19824458994429103,
+    "false_alarms_per_hour": 1.7716801412036802,
+    "median_lead": 90.0
+   },
+   "proposed": {
+    "sensitivity": 0.08252089136490251,
+    "precision": 0.19127754849449857,
+    "false_alarms_per_hour": 1.8352217973037401,
+    "median_lead": 88.0,
+    "sensitivity_minus_current": [
+     0.08252089136490251,
+     0.07378259553867962,
+     0.09125305733847712
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.031685236768802236,
+     0.025944095132886362,
+     0.03741111250068858
+    ],
+    "sensitivity_minus_anesnet": [
+     0.003203342618384397,
+     -0.002267476338819014,
+     0.00873692777591537
+    ],
+    "sensitivity_minus_xgb": [
+     -0.00010445682451254434,
+     -0.006565894168261614,
+     0.005735338457676616
+    ]
+   }
+  },
+  "30 s, 4/h": {
+   "current": {
+    "sensitivity": 0.2459958217270195,
+    "precision": 0.2902379991932231,
+    "false_alarms_per_hour": 3.2126880433349227,
+    "median_lead": 90.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.14188718662952646,
+    "precision": 0.18852047155618837,
+    "false_alarms_per_hour": 3.204471449873708,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.18631615598885792,
+    "precision": 0.22543875691448823,
+    "false_alarms_per_hour": 3.4060518761221745,
+    "median_lead": 94.0
+   },
+   "xgb": {
+    "sensitivity": 0.17600974930362118,
+    "precision": 0.22816084645698115,
+    "false_alarms_per_hour": 3.1805520333532833,
+    "median_lead": 100.0
+   },
+   "proposed": {
+    "sensitivity": 0.18450557103064066,
+    "precision": 0.22137032715843027,
+    "false_alarms_per_hour": 3.4055041032247595,
+    "median_lead": 98.0,
+    "sensitivity_minus_current": [
+     -0.06149025069637884,
+     -0.07996635941342045,
+     -0.04385820992145129
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.04261838440111421,
+     0.0347047691930874,
+     0.05030232697710703
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.0018105849582172595,
+     -0.00960576780945466,
+     0.005719442332573064
+    ],
+    "sensitivity_minus_xgb": [
+     0.008495821727019487,
+     0.00013510011404956827,
+     0.016886497447107445
+    ]
+   }
+  },
+  "30 s, 8/h": {
+   "current": {
+    "sensitivity": 0.5381267409470752,
+    "precision": 0.29682169150655413,
+    "false_alarms_per_hour": 7.15026222091478,
+    "median_lead": 100.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.4034818941504178,
+    "precision": 0.24097569301485072,
+    "false_alarms_per_hour": 6.5997504590134,
+    "median_lead": 120.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4623955431754875,
+    "precision": 0.2671314438610957,
+    "false_alarms_per_hour": 6.757143871537112,
+    "median_lead": 114.0
+   },
+   "xgb": {
+    "sensitivity": 0.4502089136490251,
+    "precision": 0.28167800435396484,
+    "false_alarms_per_hour": 6.330976557348778,
+    "median_lead": 118.0
+   },
+   "proposed": {
+    "sensitivity": 0.4845403899721449,
+    "precision": 0.27414478400323683,
+    "false_alarms_per_hour": 6.865420314259341,
+    "median_lead": 120.0,
+    "sensitivity_minus_current": [
+     -0.053586350974930363,
+     -0.07332342102704656,
+     -0.03441893602839875
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.08105849582172708,
+     0.07151498203864687,
+     0.09108401868209967
+    ],
+    "sensitivity_minus_anesnet": [
+     0.022144846796657403,
+     0.014135577140393906,
+     0.030313601612688763
+    ],
+    "sensitivity_minus_xgb": [
+     0.03433147632311978,
+     0.024703453453453456,
+     0.043962636317378075
+    ]
+   }
+  },
+  "30 s, threshold 40": {
+   "sensitivity": 0.2783774373259053,
+   "precision": 0.24048200531248415,
+   "false_alarms_per_hour": 4.647670443594608,
+   "median_lead": 108.0
+  },
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.028934540389972147,
+    "precision": 0.1432170379489448,
+    "false_alarms_per_hour": 0.897434596930443,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.036316155988857936,
+    "precision": 0.17463150172733827,
+    "false_alarms_per_hour": 0.8802710461447948,
+    "median_lead": 79.0
+   },
+   "xgb": {
+    "sensitivity": 0.03461002785515321,
+    "precision": 0.15748058057538478,
+    "false_alarms_per_hour": 0.9586025704750408,
+    "median_lead": 84.0
+   },
+   "proposed": {
+    "sensitivity": 0.038474930362116994,
+    "precision": 0.17777715639061392,
+    "false_alarms_per_hour": 0.9244580598695489,
+    "median_lead": 80.0,
+    "sensitivity_minus_current": [
+     0.038474930362116994,
+     0.033121189496405225,
+     0.04406604460904532
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.009540389972144847,
+     0.005467616751209583,
+     0.013463451699130834
+    ],
+    "sensitivity_minus_anesnet": [
+     0.002158774373259058,
+     -0.0010538511949573371,
+     0.005515220502481026
+    ],
+    "sensitivity_minus_xgb": [
+     0.003864902506963787,
+     -0.0003094584747600652,
+     0.008050312458217596
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.06413649025069637,
+    "precision": 0.16038675499731078,
+    "false_alarms_per_hour": 1.7556121362128603,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.08084958217270195,
+    "precision": 0.19449417223142149,
+    "false_alarms_per_hour": 1.7462999969568174,
+    "median_lead": 87.0
+   },
+   "xgb": {
+    "sensitivity": 0.0668175487465181,
+    "precision": 0.17528608168976798,
+    "false_alarms_per_hour": 1.642588328379708,
+    "median_lead": 90.0
+   },
+   "proposed": {
+    "sensitivity": 0.07970055710306408,
+    "precision": 0.1958883272764241,
+    "false_alarms_per_hour": 1.7079558941378157,
+    "median_lead": 86.0,
+    "sensitivity_minus_current": [
+     0.07970055710306408,
+     0.07110254689079838,
+     0.08819039874322472
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.015564066852367706,
+     0.010092447822930912,
+     0.02124913146251981
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.0011490250696378768,
+     -0.005782728318093263,
+     0.0038722152913919024
+    ],
+    "sensitivity_minus_xgb": [
+     0.012883008356545975,
+     0.007730410693757792,
+     0.01809984615422518
+    ]
+   }
+  },
+  "60 s, 4/h": {
+   "current": {
+    "sensitivity": 0.2459958217270195,
+    "precision": 0.2902379991932231,
+    "false_alarms_per_hour": 3.2126880433349227,
+    "median_lead": 90.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.15459610027855153,
+    "precision": 0.1948949349234044,
+    "false_alarms_per_hour": 3.3562045424574714,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.1852715877437326,
+    "precision": 0.21990088652011958,
+    "false_alarms_per_hour": 3.42887574684777,
+    "median_lead": 96.0
+   },
+   "xgb": {
+    "sensitivity": 0.17635793871866295,
+    "precision": 0.21715353145971378,
+    "false_alarms_per_hour": 3.3001491159554073,
+    "median_lead": 100.0
+   },
+   "proposed": {
+    "sensitivity": 0.19063370473537605,
+    "precision": 0.2200219512247267,
+    "false_alarms_per_hour": 3.4801838082389103,
+    "median_lead": 100.0,
+    "sensitivity_minus_current": [
+     -0.05536211699164345,
+     -0.07591410204981898,
+     -0.035794063644996564
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.036037604456824524,
+     0.027283835782854492,
+     0.044801581750957914
+    ],
+    "sensitivity_minus_anesnet": [
+     0.005362116991643462,
+     -0.0013099701594415684,
+     0.012187488324478602
+    ],
+    "sensitivity_minus_xgb": [
+     0.014275766016713098,
+     0.00598286839630694,
+     0.02251207162993656
+    ]
+   }
+  },
+  "60 s, 8/h": {
+   "current": {
+    "sensitivity": 0.5381267409470752,
+    "precision": 0.29682169150655413,
+    "false_alarms_per_hour": 7.15026222091478,
+    "median_lead": 100.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.4143802228412256,
+    "precision": 0.23863863195732044,
+    "false_alarms_per_hour": 6.6764386646514025,
+    "median_lead": 130.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4796309192200557,
+    "precision": 0.2636135376386619,
+    "false_alarms_per_hour": 6.901755916454488,
+    "median_lead": 126.0
+   },
+   "xgb": {
+    "sensitivity": 0.5122562674094707,
+    "precision": 0.28400317826580224,
+    "false_alarms_per_hour": 6.928779379393594,
+    "median_lead": 130.0
+   },
+   "proposed": {
+    "sensitivity": 0.47806406685236763,
+    "precision": 0.27026761051605036,
+    "false_alarms_per_hour": 6.68702894066808,
+    "median_lead": 128.0,
+    "sensitivity_minus_current": [
+     -0.06006267409470761,
+     -0.08149228995833739,
+     -0.039812090049513554
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.06368384401114202,
+     0.05382130898418836,
+     0.07469659747510538
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.0015668523676880541,
+     -0.008777316062987124,
+     0.006297188776620696
+    ],
+    "sensitivity_minus_xgb": [
+     -0.03419220055710309,
+     -0.044105579747638284,
+     -0.02416838350632435
+    ]
+   }
+  },
+  "60 s, threshold 40": {
+   "sensitivity": 0.32266713091922006,
+   "precision": 0.24840773036444297,
+   "false_alarms_per_hour": 5.044075430356761,
+   "median_lead": 112.0
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.02618384401114206,
+    "precision": 0.14587509499983098,
+    "false_alarms_per_hour": 0.7922622006268957,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.047736768802228415,
+    "precision": 0.22056588753315828,
+    "false_alarms_per_hour": 0.8753410900680658,
+    "median_lead": 76.0
+   },
+   "xgb": {
+    "sensitivity": 0.04227019498607242,
+    "precision": 0.18385609379223905,
+    "false_alarms_per_hour": 0.9586025704750408,
+    "median_lead": 82.0
+   },
+   "proposed": {
+    "sensitivity": 0.0644150417827298,
+    "precision": 0.25458643444766793,
+    "false_alarms_per_hour": 0.987817125003804,
+    "median_lead": 70.0,
+    "sensitivity_minus_current": [
+     0.0644150417827298,
+     0.05695514875281829,
+     0.07199807935974373
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.03823119777158775,
+     0.0316940859510326,
+     0.044541030990031275
+    ],
+    "sensitivity_minus_anesnet": [
+     0.01667827298050139,
+     0.012297570569904579,
+     0.02128196520107702
+    ],
+    "sensitivity_minus_xgb": [
+     0.02214484679665738,
+     0.016631975952813065,
+     0.027413793257302393
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.06500696378830083,
+    "precision": 0.16303269143682295,
+    "false_alarms_per_hour": 1.7357097209401406,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.09791086350974931,
+    "precision": 0.22496350698816067,
+    "false_alarms_per_hour": 1.7658372302979277,
+    "median_lead": 86.0
+   },
+   "xgb": {
+    "sensitivity": 0.08857938718662953,
+    "precision": 0.20369790457648737,
+    "false_alarms_per_hour": 1.7899392377841572,
+    "median_lead": 90.0
+   },
+   "proposed": {
+    "sensitivity": 0.11465877437325904,
+    "precision": 0.25326090010523583,
+    "false_alarms_per_hour": 1.7682109128533896,
+    "median_lead": 76.0,
+    "sensitivity_minus_current": [
+     0.11465877437325904,
+     0.10428500836784237,
+     0.12480435500223995
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.04965181058495821,
+     0.04139345900128702,
+     0.05792723781703828
+    ],
+    "sensitivity_minus_anesnet": [
+     0.016747910863509727,
+     0.01100879164927645,
+     0.022640967117557725
+    ],
+    "sensitivity_minus_xgb": [
+     0.026079387186629513,
+     0.019353438293309766,
+     0.03290541600496026
+    ]
+   }
+  },
+  "120 s, 4/h": {
+   "current": {
+    "sensitivity": 0.2459958217270195,
+    "precision": 0.2902379991932231,
+    "false_alarms_per_hour": 3.2126880433349227,
+    "median_lead": 90.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.16208217270194986,
+    "precision": 0.19879230644973384,
+    "false_alarms_per_hour": 3.4128077418569505,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.20912256267409474,
+    "precision": 0.2410236614106957,
+    "false_alarms_per_hour": 3.4100688773698784,
+    "median_lead": 100.0
+   },
+   "xgb": {
+    "sensitivity": 0.21532033426183844,
+    "precision": 0.24207592876125092,
+    "false_alarms_per_hour": 3.5103113175966967,
+    "median_lead": 104.0
+   },
+   "proposed": {
+    "sensitivity": 0.23293871866295265,
+    "precision": 0.2567220812977781,
+    "false_alarms_per_hour": 3.523640458100445,
+    "median_lead": 98.0,
+    "sensitivity_minus_current": [
+     -0.01305710306406685,
+     -0.03482703918911314,
+     0.00828656738845387
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.0708565459610028,
+     0.0596380698136282,
+     0.08230481792397158
+    ],
+    "sensitivity_minus_anesnet": [
+     0.023816155988857918,
+     0.016616924342604013,
+     0.030953262089532065
+    ],
+    "sensitivity_minus_xgb": [
+     0.017618384401114212,
+     0.007386406781213282,
+     0.027578144381046894
+    ]
+   }
+  },
+  "120 s, 8/h": {
+   "current": {
+    "sensitivity": 0.5381267409470752,
+    "precision": 0.29682169150655413,
+    "false_alarms_per_hour": 7.15026222091478,
+    "median_lead": 100.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.4222841225626741,
+    "precision": 0.24276802170982387,
+    "false_alarms_per_hour": 6.671143526643066,
+    "median_lead": 128.0
+   },
+   "anesnet": {
+    "sensitivity": 0.5314066852367688,
+    "precision": 0.276849258917217,
+    "false_alarms_per_hour": 7.072478469481949,
+    "median_lead": 130.0
+   },
+   "xgb": {
+    "sensitivity": 0.5279596100278552,
+    "precision": 0.28994699378141225,
+    "false_alarms_per_hour": 6.876558363173432,
+    "median_lead": 130.0
+   },
+   "proposed": {
+    "sensitivity": 0.5358635097493036,
+    "precision": 0.28755785930544564,
+    "false_alarms_per_hour": 6.891165640437812,
+    "median_lead": 128.0,
+    "sensitivity_minus_current": [
+     -0.002263231197771609,
+     -0.02465940548619185,
+     0.019783975622972655
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.11357938718662952,
+     0.10039000136208771,
+     0.1271065131003642
+    ],
+    "sensitivity_minus_anesnet": [
+     0.004456824512534818,
+     -0.004145162216600692,
+     0.01315818634646388
+    ],
+    "sensitivity_minus_xgb": [
+     0.007903899721448449,
+     -0.002363989887915802,
+     0.018284126827488655
+    ]
+   }
+  },
+  "120 s, threshold 40": {
+   "sensitivity": 0.38509749303621166,
+   "precision": 0.2739045668525877,
+   "false_alarms_per_hour": 5.3101104675343125,
+   "median_lead": 110.0
+  }
+ },
+ "inclusive thresholds | light": {
+  "new": 1893,
+  "all": 3034,
+  "at_risk_hours": 1791.9194444444445,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.31431590068674065,
+    "precision": 0.26862494678586635,
+    "false_alarms_per_hour": 0.9587484556442424,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.29434759640781827,
+    "precision": 0.24283551047159185,
+    "false_alarms_per_hour": 0.9572974975623595,
+    "median_lead": 96.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4508188061278394,
+    "precision": 0.3275904741017159,
+    "false_alarms_per_hour": 0.9916740428869726,
+    "median_lead": 84.0
+   },
+   "xgb": {
+    "sensitivity": 0.46339144215530903,
+    "precision": 0.363456140943857,
+    "false_alarms_per_hour": 0.9325195980102032,
+    "median_lead": 95.0
+   },
+   "proposed": {
+    "sensitivity": 0.4871632329635499,
+    "precision": 0.3404515124020723,
+    "false_alarms_per_hour": 1.0307382989376692,
+    "median_lead": 86.0,
+    "sensitivity_minus_current": [
+     0.17284733227680926,
+     0.14333821142290246,
+     0.20377417660626568
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.19281563655573164,
+     0.16549696267866598,
+     0.2185307837940174
+    ],
+    "sensitivity_minus_anesnet": [
+     0.036344426835710486,
+     0.0212198157373007,
+     0.05181279615422077
+    ],
+    "sensitivity_minus_xgb": [
+     0.023771790808240878,
+     0.005071541250308618,
+     0.042606620236325214
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.6444796619123085,
+    "precision": 0.27524063075977884,
+    "false_alarms_per_hour": 1.9749771737630815,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.6470153195985209,
+    "precision": 0.2589975515403397,
+    "false_alarms_per_hour": 2.0115859622905914,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.731959852086635,
+    "precision": 0.283952097943023,
+    "false_alarms_per_hour": 2.023416851265945,
+    "median_lead": 122.0
+   },
+   "xgb": {
+    "sensitivity": 0.735446381405177,
+    "precision": 0.2891025352142861,
+    "false_alarms_per_hour": 2.0219658931840625,
+    "median_lead": 130.0
+   },
+   "proposed": {
+    "sensitivity": 0.7600633914421554,
+    "precision": 0.2919169158101314,
+    "false_alarms_per_hour": 2.0094653312478394,
+    "median_lead": 130.0,
+    "sensitivity_minus_current": [
+     0.11558372952984686,
+     0.09000342245441902,
+     0.14123501820003934
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.11304807184363452,
+     0.0908599767205726,
+     0.13466167855240765
+    ],
+    "sensitivity_minus_anesnet": [
+     0.028103539355520346,
+     0.01616639127282537,
+     0.04024388676570074
+    ],
+    "sensitivity_minus_xgb": [
+     0.02461701003697836,
+     0.008604440401590195,
+     0.040908697212124076
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.31431590068674065,
+    "precision": 0.26862494678586635,
+    "false_alarms_per_hour": 0.9587484556442424,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.3209720021130481,
+    "precision": 0.25487364911657767,
+    "false_alarms_per_hour": 0.9738160972637969,
+    "median_lead": 98.0
+   },
+   "anesnet": {
+    "sensitivity": 0.49477020602218696,
+    "precision": 0.34963786701040406,
+    "false_alarms_per_hour": 0.9960269171326217,
+    "median_lead": 102.0
+   },
+   "xgb": {
+    "sensitivity": 0.5014263074484945,
+    "precision": 0.36795960138351064,
+    "false_alarms_per_hour": 0.950377543633379,
+    "median_lead": 116.0
+   },
+   "proposed": {
+    "sensitivity": 0.5268885367142102,
+    "precision": 0.35935996303569673,
+    "false_alarms_per_hour": 1.0165635545992735,
+    "median_lead": 110.0,
+    "sensitivity_minus_current": [
+     0.21257263602746956,
+     0.18105327034465982,
+     0.24402268647244976
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.2059165346011621,
+     0.17463115817103095,
+     0.23692917085412865
+    ],
+    "sensitivity_minus_anesnet": [
+     0.032118330692023245,
+     0.014711626954337432,
+     0.04895266972983362
+    ],
+    "sensitivity_minus_xgb": [
+     0.02546222926571573,
+     0.0057826197124627166,
+     0.04581666631005743
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.6444796619123085,
+    "precision": 0.27524063075977884,
+    "false_alarms_per_hour": 1.9749771737630815,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.6552562070787109,
+    "precision": 0.2586955099349703,
+    "false_alarms_per_hour": 2.015269163575371,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.736608557844691,
+    "precision": 0.27993627595804355,
+    "false_alarms_per_hour": 2.04931087241955,
+    "median_lead": 136.0
+   },
+   "xgb": {
+    "sensitivity": 0.7305863708399366,
+    "precision": 0.28672776789236604,
+    "false_alarms_per_hour": 2.0017640921978446,
+    "median_lead": 148.0
+   },
+   "proposed": {
+    "sensitivity": 0.7716851558372954,
+    "precision": 0.28997484225904957,
+    "false_alarms_per_hour": 2.043283815771728,
+    "median_lead": 140.0,
+    "sensitivity_minus_current": [
+     0.1272054939249868,
+     0.10132483114098109,
+     0.1539207121989137
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.11642894875858445,
+     0.0946299440190835,
+     0.13885753792210578
+    ],
+    "sensitivity_minus_anesnet": [
+     0.03507659799260432,
+     0.023117403162004245,
+     0.047354916774226985
+    ],
+    "sensitivity_minus_xgb": [
+     0.04109878499735875,
+     0.024689000929309417,
+     0.056820634920634924
+    ]
+   }
+  }
+ },
+ "inclusive thresholds | deep": {
+  "new": 5747,
+  "all": 9785,
+  "at_risk_hours": 1085.2611111111112,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.026552984165651643,
+    "precision": 0.13583113785712841,
+    "false_alarms_per_hour": 0.876839675039801,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.03758482686619106,
+    "precision": 0.17760095601924678,
+    "false_alarms_per_hour": 0.8991384561830997,
+    "median_lead": 76.0
+   },
+   "xgb": {
+    "sensitivity": 0.03313032886723508,
+    "precision": 0.15468137226785927,
+    "false_alarms_per_hour": 0.9345216460964334,
+    "median_lead": 84.0
+   },
+   "proposed": {
+    "sensitivity": 0.03654080389768575,
+    "precision": 0.1745061328158259,
+    "false_alarms_per_hour": 0.9046670796070583,
+    "median_lead": 80.0,
+    "sensitivity_minus_current": [
+     0.03654080389768575,
+     0.03127454764536591,
+     0.04208882467328583
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.009987819732034105,
+     0.005848412158110411,
+     0.013994769740214552
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.0010440229685053093,
+     -0.004305894539291125,
+     0.00255789185239313
+    ],
+    "sensitivity_minus_xgb": [
+     0.003410475030450666,
+     -0.0008872485040717239,
+     0.007705204400824603
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.058047677048895074,
+    "precision": 0.15482588284043736,
+    "false_alarms_per_hour": 1.6642999380589412,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.07774491038802854,
+    "precision": 0.1928246346381644,
+    "false_alarms_per_hour": 1.7201390346409209,
+    "median_lead": 84.0
+   },
+   "xgb": {
+    "sensitivity": 0.07910214024708544,
+    "precision": 0.17984027268552708,
+    "false_alarms_per_hour": 1.8909734984412352,
+    "median_lead": 91.0
+   },
+   "proposed": {
+    "sensitivity": 0.08380024360535931,
+    "precision": 0.1968087002340885,
+    "false_alarms_per_hour": 1.7982769123661995,
+    "median_lead": 88.0,
+    "sensitivity_minus_current": [
+     0.08380024360535931,
+     0.074938971437552,
+     0.09280788008915855
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.02575256655646424,
+     0.0200814119095376,
+     0.03158078208538327
+    ],
+    "sensitivity_minus_anesnet": [
+     0.0060553332173307745,
+     0.0013972431475669205,
+     0.011065857503152582
+    ],
+    "sensitivity_minus_xgb": [
+     0.004698103358273878,
+     -0.0011834926908021925,
+     0.010271258781929912
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.025369758134678965,
+    "precision": 0.1397869157792509,
+    "false_alarms_per_hour": 0.8151033801389321,
+    "median_lead": 89.0
+   },
+   "anesnet": {
+    "sensitivity": 0.04781625195754306,
+    "precision": 0.21895385191640618,
+    "false_alarms_per_hour": 0.8950841323388635,
+    "median_lead": 75.0
+   },
+   "xgb": {
+    "sensitivity": 0.03887245519401426,
+    "precision": 0.18249674530429602,
+    "false_alarms_per_hour": 0.8912140959420928,
+    "median_lead": 83.0
+   },
+   "proposed": {
+    "sensitivity": 0.0608665390638594,
+    "precision": 0.2527843460513416,
+    "false_alarms_per_hour": 0.9448417431544891,
+    "median_lead": 70.0,
+    "sensitivity_minus_current": [
+     0.0608665390638594,
+     0.053529450067517824,
+     0.06831517820466279
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.03549678092918043,
+     0.029205231619244355,
+     0.04172232093199229
+    ],
+    "sensitivity_minus_anesnet": [
+     0.013050287106316338,
+     0.008641734289971136,
+     0.01767546460783242
+    ],
+    "sensitivity_minus_xgb": [
+     0.021994083869845138,
+     0.016620797732596546,
+     0.0274814777035193
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.06215416739168263,
+    "precision": 0.1608967959068107,
+    "false_alarms_per_hour": 1.7039217392639763,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.09942578736732208,
+    "precision": 0.22490821225861612,
+    "false_alarms_per_hour": 1.80527983536988,
+    "median_lead": 88.0
+   },
+   "xgb": {
+    "sensitivity": 0.08707151557334261,
+    "precision": 0.2038482397408309,
+    "false_alarms_per_hour": 1.7724766697210605,
+    "median_lead": 88.0
+   },
+   "proposed": {
+    "sensitivity": 0.1153297372542196,
+    "precision": 0.2502120058610549,
+    "false_alarms_per_hour": 1.8122827583735606,
+    "median_lead": 78.0,
+    "sensitivity_minus_current": [
+     0.1153297372542196,
+     0.10481297846441048,
+     0.12563165549872804
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.05317556986253698,
+     0.04479610299763564,
+     0.06167665278344515
+    ],
+    "sensitivity_minus_anesnet": [
+     0.015903949886897528,
+     0.01021462726763253,
+     0.021767993988281557
+    ],
+    "sensitivity_minus_xgb": [
+     0.028258221680876994,
+     0.021345281652015425,
+     0.03517806574850107
+    ]
+   }
+  }
+ },
+ "at least 10 s | light": {
+  "new": 3495,
+  "all": 5068,
+  "at_risk_hours": 1793.6722222222222,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.4217453505007153,
+    "precision": 0.46526449968132566,
+    "false_alarms_per_hour": 0.9355109474355837,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.3398569384835479,
+    "precision": 0.3898200729872324,
+    "false_alarms_per_hour": 0.9466612567018003,
+    "median_lead": 108.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4627181688125894,
+    "precision": 0.47659238242877916,
+    "false_alarms_per_hour": 0.9445426979412194,
+    "median_lead": 106.0
+   },
+   "xgb": {
+    "sensitivity": 0.4960801144492132,
+    "precision": 0.5058832252643441,
+    "false_alarms_per_hour": 0.9374065000108406,
+    "median_lead": 116.0
+   },
+   "proposed": {
+    "sensitivity": 0.4881258941344779,
+    "precision": 0.4790152105100776,
+    "false_alarms_per_hour": 0.984349302021613,
+    "median_lead": 107.0,
+    "sensitivity_minus_current": [
+     0.06638054363376256,
+     0.0421927232282556,
+     0.09238049444880855
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.14826895565092996,
+     0.12753132571130438,
+     0.16825962330952338
+    ],
+    "sensitivity_minus_anesnet": [
+     0.025407725321888452,
+     0.01392649549310012,
+     0.036682544123838194
+    ],
+    "sensitivity_minus_xgb": [
+     -0.007954220314735305,
+     -0.023108810012090922,
+     0.007215431802305256
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.7831187410586552,
+    "precision": 0.4282238442822384,
+    "false_alarms_per_hour": 2.0962581420487454,
+    "median_lead": 110.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.7276680972818312,
+    "precision": 0.3976955298384535,
+    "false_alarms_per_hour": 2.014303368942053,
+    "median_lead": 130.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7550214592274679,
+    "precision": 0.408689529994673,
+    "false_alarms_per_hour": 2.036157975103837,
+    "median_lead": 140.0
+   },
+   "xgb": {
+    "sensitivity": 0.762689556509299,
+    "precision": 0.42250894759630253,
+    "false_alarms_per_hour": 1.9946788246335108,
+    "median_lead": 150.0
+   },
+   "proposed": {
+    "sensitivity": 0.7760228898426323,
+    "precision": 0.4159542456263769,
+    "false_alarms_per_hour": 2.014749381312701,
+    "median_lead": 150.0,
+    "sensitivity_minus_current": [
+     -0.007095851216022853,
+     -0.0250781940203661,
+     0.011399293423488239
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.04835479256080111,
+     0.032073802288115016,
+     0.06408303689797899
+    ],
+    "sensitivity_minus_anesnet": [
+     0.021001430615164463,
+     0.011225214331185555,
+     0.030959013745337247
+    ],
+    "sensitivity_minus_xgb": [
+     0.013333333333333308,
+     0.0017736523014141824,
+     0.024198704535550425
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.4217453505007153,
+    "precision": 0.46526449968132566,
+    "false_alarms_per_hour": 0.9355109474355837,
+    "median_lead": 80.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.37510729613733906,
+    "precision": 0.4051916663952615,
+    "false_alarms_per_hour": 0.9721954649214368,
+    "median_lead": 110.0
+   },
+   "anesnet": {
+    "sensitivity": 0.48320457796852645,
+    "precision": 0.48436009729198065,
+    "false_alarms_per_hour": 0.9531284360762061,
+    "median_lead": 120.0
+   },
+   "xgb": {
+    "sensitivity": 0.49258941344778256,
+    "precision": 0.5005383202086641,
+    "false_alarms_per_hour": 0.9352879412502594,
+    "median_lead": 130.0
+   },
+   "proposed": {
+    "sensitivity": 0.5184549356223176,
+    "precision": 0.4888565079731041,
+    "false_alarms_per_hour": 0.9957226174731542,
+    "median_lead": 124.0,
+    "sensitivity_minus_current": [
+     0.09670958512160227,
+     0.07134672662052298,
+     0.12267639935069417
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.14334763948497853,
+     0.11992388339278677,
+     0.1664484939636111
+    ],
+    "sensitivity_minus_anesnet": [
+     0.03525035765379114,
+     0.02252366504854369,
+     0.04796868007016213
+    ],
+    "sensitivity_minus_xgb": [
+     0.025865522174535027,
+     0.009343512732998216,
+     0.04192522882945431
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.7831187410586552,
+    "precision": 0.4282238442822384,
+    "false_alarms_per_hour": 2.0962581420487454,
+    "median_lead": 110.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.7307010014306152,
+    "precision": 0.3969258720989974,
+    "false_alarms_per_hour": 2.0351544472698775,
+    "median_lead": 138.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7411158798283263,
+    "precision": 0.4008475984433579,
+    "false_alarms_per_hour": 2.0409526080883102,
+    "median_lead": 150.0
+   },
+   "xgb": {
+    "sensitivity": 0.7373390557939914,
+    "precision": 0.4122951339751749,
+    "false_alarms_per_hour": 1.9728242184717264,
+    "median_lead": 156.0
+   },
+   "proposed": {
+    "sensitivity": 0.7460371959942776,
+    "precision": 0.4060112918048017,
+    "false_alarms_per_hour": 2.0089512204942683,
+    "median_lead": 159.0,
+    "sensitivity_minus_current": [
+     -0.03708154506437755,
+     -0.057462327294023174,
+     -0.01726876210221605
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.01533619456366242,
+     -0.0030912393636911037,
+     0.03258304734394255
+    ],
+    "sensitivity_minus_anesnet": [
+     0.004921316165951373,
+     -0.003020244331939244,
+     0.012641264882362805
+    ],
+    "sensitivity_minus_xgb": [
+     0.008698140200286253,
+     -0.00345729096898426,
+     0.020962309331850608
+    ]
+   }
+  }
+ },
+ "at least 10 s | deep": {
+  "new": 10144,
+  "all": 15621,
+  "at_risk_hours": 1095.3444444444444,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.021175078864353315,
+    "precision": 0.18142618851474185,
+    "false_alarms_per_hour": 0.8574471754191985,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.028391167192429023,
+    "precision": 0.21241678604492092,
+    "false_alarms_per_hour": 0.9195281037928202,
+    "median_lead": 84.0
+   },
+   "xgb": {
+    "sensitivity": 0.025552050473186122,
+    "precision": 0.18792293640836424,
+    "false_alarms_per_hour": 0.974305393534251,
+    "median_lead": 86.0
+   },
+   "proposed": {
+    "sensitivity": 0.028233438485804417,
+    "precision": 0.21431394145754606,
+    "false_alarms_per_hour": 0.9191629218612105,
+    "median_lead": 82.0,
+    "sensitivity_minus_current": [
+     0.028233438485804417,
+     0.024279848252033994,
+     0.0322581947727998
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.0070583596214511025,
+     0.004169029249284026,
+     0.009997089240230019
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.0001577287066246054,
+     -0.002381638607957322,
+     0.0020953587369525184
+    ],
+    "sensitivity_minus_xgb": [
+     0.002681388012618295,
+     -8.417457792764534e-05,
+     0.005565175611921218
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.04714116719242902,
+    "precision": 0.20070864635056332,
+    "false_alarms_per_hour": 1.671255110011057,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.0626577287066246,
+    "precision": 0.23670891369624006,
+    "false_alarms_per_hour": 1.7762449153487991,
+    "median_lead": 90.0
+   },
+   "xgb": {
+    "sensitivity": 0.062480283911671916,
+    "precision": 0.22312401555910366,
+    "false_alarms_per_hour": 1.9038760004463335,
+    "median_lead": 100.0
+   },
+   "proposed": {
+    "sensitivity": 0.06389984227129339,
+    "precision": 0.2409704164832937,
+    "false_alarms_per_hour": 1.7872003732970856,
+    "median_lead": 90.0,
+    "sensitivity_minus_current": [
+     0.06389984227129339,
+     0.05690585214238304,
+     0.07085814449277862
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.016758675078864367,
+     0.012822968176393591,
+     0.02105185312344103
+    ],
+    "sensitivity_minus_anesnet": [
+     0.001242113564668787,
+     -0.0019598862821865117,
+     0.004798793719056853
+    ],
+    "sensitivity_minus_xgb": [
+     0.0014195583596214728,
+     -0.0028095505315455494,
+     0.005533124430457621
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.021431388012618298,
+    "precision": 0.18526695370855217,
+    "false_alarms_per_hour": 0.8426573071890122,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.03613958990536278,
+    "precision": 0.26445269483238526,
+    "false_alarms_per_hour": 0.8930524137511284,
+    "median_lead": 80.0
+   },
+   "xgb": {
+    "sensitivity": 0.029120662460567825,
+    "precision": 0.21749964983966516,
+    "false_alarms_per_hour": 0.9189803308954059,
+    "median_lead": 84.0
+   },
+   "proposed": {
+    "sensitivity": 0.045761041009463724,
+    "precision": 0.3075432048854358,
+    "false_alarms_per_hour": 0.9175196031689676,
+    "median_lead": 76.0,
+    "sensitivity_minus_current": [
+     0.045761041009463724,
+     0.04026002369565533,
+     0.051207786352581205
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.024329652996845426,
+     0.01961933325461183,
+     0.02907599442082273
+    ],
+    "sensitivity_minus_anesnet": [
+     0.009621451104100946,
+     0.006804705539060927,
+     0.012596492316942437
+    ],
+    "sensitivity_minus_xgb": [
+     0.0166403785488959,
+     0.012657334955535173,
+     0.020884044903793232
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.05084779179810726,
+    "precision": 0.2076600911570446,
+    "false_alarms_per_hour": 1.715624714701616,
+    "median_lead": 98.0
+   },
+   "anesnet": {
+    "sensitivity": 0.07649842271293376,
+    "precision": 0.2746516120856352,
+    "false_alarms_per_hour": 1.7682109128533896,
+    "median_lead": 90.0
+   },
+   "xgb": {
+    "sensitivity": 0.06317034700315458,
+    "precision": 0.24642401114158044,
+    "false_alarms_per_hour": 1.6937137988050435,
+    "median_lead": 90.0
+   },
+   "proposed": {
+    "sensitivity": 0.0871845425867508,
+    "precision": 0.30499121443306254,
+    "false_alarms_per_hour": 1.7464825879226218,
+    "median_lead": 82.0,
+    "sensitivity_minus_current": [
+     0.0871845425867508,
+     0.07877172811648088,
+     0.0956661336293323
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.03633675078864355,
+     0.02995510423416732,
+     0.042984122091377065
+    ],
+    "sensitivity_minus_anesnet": [
+     0.01068611987381704,
+     0.006678317739904102,
+     0.014890432614299606
+    ],
+    "sensitivity_minus_xgb": [
+     0.02401419558359623,
+     0.01895702151311346,
+     0.029667129547301527
+    ]
+   }
+  }
+ },
+ "at least 60 s | light": {
+  "new": 1216,
+  "all": 2058,
+  "at_risk_hours": 1793.6722222222222,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.28042763157894735,
+    "precision": 0.1728219696969697,
+    "false_alarms_per_hour": 0.9739795144040314,
+    "median_lead": 60.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.26151315789473684,
+    "precision": 0.1553437884206368,
+    "false_alarms_per_hour": 0.9739795144040315,
+    "median_lead": 100.0
+   },
+   "anesnet": {
+    "sensitivity": 0.4577302631578948,
+    "precision": 0.2447318628296201,
+    "false_alarms_per_hour": 0.9888094257280997,
+    "median_lead": 74.0
+   },
+   "xgb": {
+    "sensitivity": 0.4865131578947368,
+    "precision": 0.28172012229670085,
+    "false_alarms_per_hour": 0.9352879412502594,
+    "median_lead": 77.0
+   },
+   "proposed": {
+    "sensitivity": 0.5083881578947368,
+    "precision": 0.26081838467166635,
+    "false_alarms_per_hour": 1.0113330504458575,
+    "median_lead": 78.0,
+    "sensitivity_minus_current": [
+     0.22796052631578945,
+     0.1915770817747097,
+     0.26392198694334756
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.24687499999999996,
+     0.21839358552090807,
+     0.2770934232250963
+    ],
+    "sensitivity_minus_anesnet": [
+     0.05065789473684201,
+     0.032414286515193215,
+     0.06811945117029862
+    ],
+    "sensitivity_minus_xgb": [
+     0.021874999999999978,
+     -0.0012269869269469534,
+     0.046094365152466094
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.5674342105263158,
+    "precision": 0.18059111007679776,
+    "false_alarms_per_hour": 1.9630119463174556,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.5912828947368421,
+    "precision": 0.16715809061788497,
+    "false_alarms_per_hour": 2.0762990884622172,
+    "median_lead": 93.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7213815789473683,
+    "precision": 0.20379832618591803,
+    "false_alarms_per_hour": 2.0341509194359184,
+    "median_lead": 112.0
+   },
+   "xgb": {
+    "sensitivity": 0.7358552631578947,
+    "precision": 0.20968029725980789,
+    "false_alarms_per_hour": 2.0203245359458095,
+    "median_lead": 120.0
+   },
+   "proposed": {
+    "sensitivity": 0.7600328947368421,
+    "precision": 0.21186921527410535,
+    "false_alarms_per_hour": 2.0146378782200385,
+    "median_lead": 114.0,
+    "sensitivity_minus_current": [
+     0.19259868421052628,
+     0.162323898944565,
+     0.22361947492564865
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.16874999999999996,
+     0.14116580846997528,
+     0.19501872973021941
+    ],
+    "sensitivity_minus_anesnet": [
+     0.038651315789473784,
+     0.023791421732016236,
+     0.05329052969502408
+    ],
+    "sensitivity_minus_xgb": [
+     0.024177631578947367,
+     0.005756863828675078,
+     0.04288440509065222
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.28042763157894735,
+    "precision": 0.1728219696969697,
+    "false_alarms_per_hour": 0.9739795144040314,
+    "median_lead": 60.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.27532894736842106,
+    "precision": 0.15916737980869197,
+    "false_alarms_per_hour": 0.9661742979176797,
+    "median_lead": 96.0
+   },
+   "anesnet": {
+    "sensitivity": 0.5365131578947369,
+    "precision": 0.2768135366896699,
+    "false_alarms_per_hour": 0.9839032896509643,
+    "median_lead": 98.0
+   },
+   "xgb": {
+    "sensitivity": 0.5521381578947369,
+    "precision": 0.2964758822959973,
+    "false_alarms_per_hour": 0.9482222999990709,
+    "median_lead": 100.0
+   },
+   "proposed": {
+    "sensitivity": 0.5907894736842105,
+    "precision": 0.2885564560978634,
+    "false_alarms_per_hour": 1.0235983906386958,
+    "median_lead": 100.0,
+    "sensitivity_minus_current": [
+     0.3103618421052632,
+     0.2749733979030204,
+     0.34612891414141417
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.31546052631578947,
+     0.28217588601754184,
+     0.3486826706967372
+    ],
+    "sensitivity_minus_anesnet": [
+     0.05427631578947367,
+     0.03635578002244669,
+     0.07202870576056246
+    ],
+    "sensitivity_minus_xgb": [
+     0.03865131578947367,
+     0.01583762961122523,
+     0.0608629048634379
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.5674342105263158,
+    "precision": 0.18059111007679776,
+    "false_alarms_per_hour": 1.9630119463174556,
+    "median_lead": 70.0
+   },
+   "gru_bis": {
+    "sensitivity": 0.5981907894736842,
+    "precision": 0.16991883638385924,
+    "false_alarms_per_hour": 2.069385896717163,
+    "median_lead": 98.0
+   },
+   "anesnet": {
+    "sensitivity": 0.7534539473684211,
+    "precision": 0.20800991169706307,
+    "false_alarms_per_hour": 2.028910274080796,
+    "median_lead": 128.0
+   },
+   "xgb": {
+    "sensitivity": 0.7350328947368421,
+    "precision": 0.21208728216784914,
+    "false_alarms_per_hour": 1.9598898597229149,
+    "median_lead": 140.0
+   },
+   "proposed": {
+    "sensitivity": 0.7896381578947368,
+    "precision": 0.21591122847295158,
+    "false_alarms_per_hour": 2.0269032184128775,
+    "median_lead": 133.0,
+    "sensitivity_minus_current": [
+     0.22220394736842097,
+     0.18943304465083702,
+     0.255207558189245
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.1914473684210526,
+     0.16391545130002655,
+     0.21916477279577537
+    ],
+    "sensitivity_minus_anesnet": [
+     0.03618421052631571,
+     0.021742081797152785,
+     0.05148243324355408
+    ],
+    "sensitivity_minus_xgb": [
+     0.05460526315789471,
+     0.03562963212550457,
+     0.07328497628445388
+    ]
+   }
+  }
+ },
+ "at least 60 s | deep": {
+  "new": 3609,
+  "all": 6616,
+  "at_risk_hours": 1095.3444444444444,
+  "60 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.03491271820448878,
+    "precision": 0.12195910001916448,
+    "false_alarms_per_hour": 0.8315192582749212,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.043945691327237454,
+    "precision": 0.1471472544153441,
+    "false_alarms_per_hour": 0.8307888944117021,
+    "median_lead": 78.0
+   },
+   "xgb": {
+    "sensitivity": 0.038182321972845656,
+    "precision": 0.12990895853357817,
+    "false_alarms_per_hour": 0.8380925330438929,
+    "median_lead": 80.0
+   },
+   "proposed": {
+    "sensitivity": 0.04810196730396231,
+    "precision": 0.15204057087893075,
+    "false_alarms_per_hour": 0.8828273196660614,
+    "median_lead": 78.0,
+    "sensitivity_minus_current": [
+     0.04810196730396231,
+     0.04092503044219599,
+     0.05550361111589629
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.013189249099473527,
+     0.007504462397964057,
+     0.018838034746870905
+    ],
+    "sensitivity_minus_anesnet": [
+     0.004156275976724855,
+     -3.0704926901581285e-19,
+     0.008524357456987684
+    ],
+    "sensitivity_minus_xgb": [
+     0.009919645331116653,
+     0.004007208123756709,
+     0.01545098216578575
+    ]
+   }
+  },
+  "60 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.07819340537545026,
+    "precision": 0.12851807746285482,
+    "false_alarms_per_hour": 1.7532384536573986,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.10468273760044333,
+    "precision": 0.15938401385295237,
+    "false_alarms_per_hour": 1.8224404296974062,
+    "median_lead": 84.0
+   },
+   "xgb": {
+    "sensitivity": 0.085840953172624,
+    "precision": 0.14283105403127352,
+    "false_alarms_per_hour": 1.7072255302745964,
+    "median_lead": 87.0
+   },
+   "proposed": {
+    "sensitivity": 0.09814353006372957,
+    "precision": 0.15747379362451158,
+    "false_alarms_per_hour": 1.723293535265416,
+    "median_lead": 84.0,
+    "sensitivity_minus_current": [
+     0.09814353006372957,
+     0.08732862425586821,
+     0.10891992680867811
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.019950124688279308,
+     0.012022449883007654,
+     0.02770415149865614
+    ],
+    "sensitivity_minus_anesnet": [
+     -0.006539207536713762,
+     -0.013013990024863926,
+     0.0003017464847454616
+    ],
+    "sensitivity_minus_xgb": [
+     0.012302576891105574,
+     0.004913697257800741,
+     0.019699581856754474
+    ]
+   }
+  },
+  "120 s, 1/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.03518980326960377,
+    "precision": 0.1254523705908261,
+    "false_alarms_per_hour": 0.8112516610705918,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.061623718481573844,
+    "precision": 0.18924933365167307,
+    "false_alarms_per_hour": 0.8658463598462178,
+    "median_lead": 78.0
+   },
+   "xgb": {
+    "sensitivity": 0.05403158769742311,
+    "precision": 0.15543523579123283,
+    "false_alarms_per_hour": 0.9518467047402644,
+    "median_lead": 80.0
+   },
+   "proposed": {
+    "sensitivity": 0.08190634524799113,
+    "precision": 0.21804867320788995,
+    "false_alarms_per_hour": 0.9706535742181556,
+    "median_lead": 66.0,
+    "sensitivity_minus_current": [
+     0.08190634524799113,
+     0.07161893445245548,
+     0.09219305935914006
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.046716541978387364,
+     0.03779790636398051,
+     0.0559362527931604
+    ],
+    "sensitivity_minus_anesnet": [
+     0.02028262676641729,
+     0.014336613290806266,
+     0.02668909925673351
+    ],
+    "sensitivity_minus_xgb": [
+     0.027874757550568022,
+     0.0199938346602773,
+     0.03579517644617873
+    ]
+   }
+  },
+  "120 s, 2/h": {
+   "current": {
+    "sensitivity": 0.0,
+    "precision": null,
+    "false_alarms_per_hour": 0.0,
+    "median_lead": null
+   },
+   "gru_bis": {
+    "sensitivity": 0.07946799667497921,
+    "precision": 0.13195333366970002,
+    "false_alarms_per_hour": 1.7221979894705874,
+    "median_lead": 90.0
+   },
+   "anesnet": {
+    "sensitivity": 0.12169576059850376,
+    "precision": 0.18335542200089827,
+    "false_alarms_per_hour": 1.7895740558525475,
+    "median_lead": 82.0
+   },
+   "xgb": {
+    "sensitivity": 0.11310612357993903,
+    "precision": 0.1644190667979786,
+    "false_alarms_per_hour": 1.8783132652336658,
+    "median_lead": 84.0
+   },
+   "proposed": {
+    "sensitivity": 0.14829592684954282,
+    "precision": 0.20844146670915303,
+    "false_alarms_per_hour": 1.8742962639859608,
+    "median_lead": 73.0,
+    "sensitivity_minus_current": [
+     0.14829592684954282,
+     0.1348476548442561,
+     0.16118971159533954
+    ],
+    "sensitivity_minus_gru_bis": [
+     0.06882793017456361,
+     0.05749052132701422,
+     0.07952189598014406
+    ],
+    "sensitivity_minus_anesnet": [
+     0.02660016625103906,
+     0.01912637682646258,
+     0.03421802211721959
+    ],
+    "sensitivity_minus_xgb": [
+     0.03518980326960379,
+     0.025859142010188182,
+     0.04458788929393091
+    ]
+   }
+  }
+ }
+}

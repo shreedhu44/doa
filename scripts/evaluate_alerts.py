@@ -27,19 +27,20 @@ def recordings(d, subj, part):
     cut = np.r_[0, np.flatnonzero(np.diff(d["CASE"])) + 1]
     span = {int(d["CASE"][a]): (int(a), int(b)) for a, b in zip(cut, np.r_[cut[1:], len(d["CASE"])])}
     target = dict(zip((d["win_start"] + C.W + C.BASE_H).tolist(), d["win_y"].tolist()))
-    truth, case, offset, pos = [], [], 0, np.empty(len(S), np.int64)
+    truth, case, row, offset, pos = [], [], [], 0, np.empty(len(S), np.int64)
     for c in dict.fromkeys(K.tolist()):
         a, b = span[c]
         n = (b - a) // C.STRIDE + 1
         truth.append(np.array([target.get(a + C.STRIDE * i, np.nan) for i in range(n)]))
         case.append(np.full(n, c))
+        row.append(a + C.STRIDE * np.arange(n))
         k = K == c
         pos[k] = offset + (S[k] - a) // C.STRIDE + C.W // C.STRIDE
         offset += n
     truth, case = np.concatenate(truth), np.concatenate(case)
     current = np.full(len(truth), np.nan)
     current[pos] = np.asarray(d["NUM"][:, 0])[S + C.W - 1]
-    return {"bis": truth, "case": case, "current": current, "pos": pos, "mask": mask,
+    return {"bis": truth, "case": case, "current": current, "pos": pos, "mask": mask, "row": np.concatenate(row),
             "patient": np.array([subj[int(c)] for c in case])}
 
 
@@ -101,7 +102,8 @@ def evaluate(R, T, score, thr, event):
     hours = T["at_risk"].sum() * C.STRIDE / 3600
     return {"sensitivity": float(found.mean()), "precision": float(true.mean()) if len(alarm) else np.nan,
             "false_alarms_per_hour": float((~true).sum() / hours),
-            "median_lead": float(np.nanmedian(lead)) if found.any() else np.nan, "_found": found.astype(float)}
+            "median_lead": float(np.nanmedian(lead)) if found.any() else np.nan, "alarms_per_hour": float(len(alarm) / hours),
+            "_found": found.astype(float), "_lead": lead, "_alarm": alarm, "_true": true}
 
 
 def threshold(R, T, score, event, target):

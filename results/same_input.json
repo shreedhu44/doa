@@ -1,0 +1,1458 @@
+{
+ "30": {
+  "MAE": {
+   "proposed": 3.3474687046807774,
+   "gru_nogaps": 3.3379132143132644,
+   "gru_all": 3.3651423388509945,
+   "anesnet_all": 3.3899064010851836,
+   "anesnet_compact": 3.3865313314576353,
+   "xgb_all": 3.3810026651050893,
+   "xgb_compact": 3.379854392276397,
+   "transformer": 3.397044442059328,
+   "clip_proposed": 3.3557286038083447,
+   "gru_bis": 3.412657199497974
+  },
+  "RMSE": {
+   "proposed": 5.189911829970945,
+   "gru_nogaps": 5.192537040856166,
+   "gru_all": 5.224175774068128,
+   "anesnet_all": 5.231514980147148,
+   "anesnet_compact": 5.227078168008591,
+   "xgb_all": 5.172000519076886,
+   "xgb_compact": 5.186322597988482,
+   "transformer": 5.2598413992791695,
+   "clip_proposed": 5.206256635791045,
+   "gru_bis": 5.375574516358631
+  },
+  "MAE_sd_seeds": {
+   "proposed": 0.005663018804323975,
+   "gru_nogaps": 0.004393165601118733,
+   "gru_all": 0.0033909933017752555,
+   "anesnet_all": 0.005183029085132118,
+   "anesnet_compact": 0.004731097170095252,
+   "xgb_all": 0.0019592334547054347,
+   "xgb_compact": 0.001237058625183298,
+   "transformer": 0.004676518730481653,
+   "clip_proposed": 0.006170586692205448,
+   "gru_bis": 0.0021050398399395354
+  },
+  "outside_0_100": {
+   "proposed": 0,
+   "gru_nogaps": 2,
+   "gru_all": 0,
+   "anesnet_all": 27,
+   "anesnet_compact": 26,
+   "xgb_all": 3,
+   "xgb_compact": 1,
+   "transformer": 0,
+   "clip_proposed": 0,
+   "gru_bis": 0
+  },
+  "MAE_outputs_clipped": {
+   "proposed": 3.3474687046807774,
+   "gru_nogaps": 3.337909749074903,
+   "gru_all": 3.3651423388509945,
+   "anesnet_all": 3.389765546211076,
+   "anesnet_compact": 3.3863492381418197,
+   "xgb_all": 3.3810017256542695,
+   "xgb_compact": 3.3798533864365314,
+   "transformer": 3.397044442059328,
+   "clip_proposed": 3.3557286038083447,
+   "gru_bis": 3.412657199497974
+  },
+  "paired": {
+   "proposed - gru_nogaps": {
+    "diff": 0.009555490367512942,
+    "ci": [
+     -0.0008275757509729345,
+     0.02053898804811235
+    ],
+    "share_patients_A_better": 0.4574468085106383
+   },
+   "proposed - gru_all": {
+    "diff": -0.01767363417021689,
+    "ci": [
+     -0.02846485776105747,
+     -0.00634257059797365
+    ],
+    "share_patients_A_better": 0.5972644376899696
+   },
+   "proposed - anesnet_all": {
+    "diff": -0.04243769640440634,
+    "ci": [
+     -0.061961654599944696,
+     -0.017879621351967495
+    ],
+    "share_patients_A_better": 0.6367781155015197
+   },
+   "proposed - anesnet_compact": {
+    "diff": -0.039062626776857914,
+    "ci": [
+     -0.058798850543416534,
+     -0.014764298446103252
+    ],
+    "share_patients_A_better": 0.6170212765957447
+   },
+   "proposed - xgb_all": {
+    "diff": -0.033533960424311754,
+    "ci": [
+     -0.0538761574999849,
+     -0.01008180959740893
+    ],
+    "share_patients_A_better": 0.5957446808510638
+   },
+   "proposed - xgb_compact": {
+    "diff": -0.03238568759561938,
+    "ci": [
+     -0.05181965968851064,
+     -0.009941715054569401
+    ],
+    "share_patients_A_better": 0.5972644376899696
+   },
+   "proposed - transformer": {
+    "diff": -0.04957573737855041,
+    "ci": [
+     -0.06188129085913937,
+     -0.0375286129938289
+    ],
+    "share_patients_A_better": 0.6838905775075987
+   },
+   "proposed - clip_proposed": {
+    "diff": -0.00825989912756739,
+    "ci": [
+     -0.017983923141112333,
+     0.0015462704127903707
+    ],
+    "share_patients_A_better": 0.5501519756838906
+   },
+   "proposed - gru_bis": {
+    "diff": -0.06518849481719678,
+    "ci": [
+     -0.08758412660464097,
+     -0.03875069233855047
+    ],
+    "share_patients_A_better": 0.6671732522796353
+   }
+  },
+  "paired_same_input": {
+   "gru_nogaps - anesnet_compact": {
+    "diff": -0.04861811714437086,
+    "ci": [
+     -0.06617209376498191,
+     -0.028211038238301202
+    ],
+    "share_patients_A_better": 0.6231003039513677
+   },
+   "gru_nogaps - xgb_compact": {
+    "diff": -0.04194117796313232,
+    "ci": [
+     -0.059780662784136226,
+     -0.02270560095986382
+    ],
+    "share_patients_A_better": 0.5972644376899696
+   },
+   "anesnet_compact - anesnet_all": {
+    "diff": -0.0033750696275484265,
+    "ci": [
+     -0.010874900211885846,
+     0.004672911799030576
+    ],
+    "share_patients_A_better": 0.5455927051671733
+   },
+   "xgb_compact - xgb_all": {
+    "diff": -0.0011482728286923759,
+    "ci": [
+     -0.005615977082915456,
+     0.0030891166016903714
+    ],
+    "share_patients_A_better": 0.5182370820668692
+   },
+   "gru_nogaps - gru_all": {
+    "diff": -0.02722912453772983,
+    "ci": [
+     -0.04027606698313264,
+     -0.01634364612826257
+    ],
+    "share_patients_A_better": 0.6291793313069909
+   },
+   "clip_proposed - xgb_all": {
+    "diff": -0.025274061296744366,
+    "ci": [
+     -0.046257358768077905,
+     -0.0008337805171229689
+    ],
+    "share_patients_A_better": 0.5699088145896657
+   },
+   "clip_proposed - gru_bis": {
+    "diff": -0.05692859568962939,
+    "ci": [
+     -0.08060884618154134,
+     -0.029186278049963404
+    ],
+    "share_patients_A_better": 0.6413373860182371
+   }
+  },
+  "phase": {
+   "induction": {
+    "windows": 1402,
+    "MAE": {
+     "proposed": 6.687205110568973,
+     "gru_nogaps": 6.490092454657235,
+     "gru_all": 6.47667878214881,
+     "anesnet_all": 7.111057037157611,
+     "anesnet_compact": 7.0946357702562715,
+     "xgb_all": 6.960722206050421,
+     "xgb_compact": 6.873839960764887,
+     "transformer": 6.727237319946289,
+     "clip_proposed": 6.799453150086668,
+     "gru_bis": 7.259971656744899
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.407430659687298,
+      "ci": [
+       -0.824859165247649,
+       0.0008549454880903138
+      ],
+      "share_patients_A_better": 0.5335051546391752
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.1866348501959125,
+      "ci": [
+       -0.47472786444254644,
+       0.11097385816130723
+      ],
+      "share_patients_A_better": 0.5644329896907216
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.4238519265886375,
+      "ci": [
+       -0.8283482772947439,
+       -0.02441101649452932
+      ],
+      "share_patients_A_better": 0.538659793814433
+     },
+     "proposed - xgb_all": {
+      "diff": -0.27351709548144837,
+      "ci": [
+       -0.5529659792412048,
+       0.00875656145166664
+      ],
+      "share_patients_A_better": 0.5850515463917526
+     },
+     "proposed - gru_bis": {
+      "diff": -0.5727665461759255,
+      "ci": [
+       -0.993351847225286,
+       -0.15942950236616218
+      ],
+      "share_patients_A_better": 0.5747422680412371
+     }
+    }
+   },
+   "maintenance": {
+    "windows": 56030,
+    "MAE": {
+     "proposed": 3.2157524411649168,
+     "gru_nogaps": 3.213807037759312,
+     "gru_all": 3.2331569258158877,
+     "anesnet_all": 3.2558533950957704,
+     "anesnet_compact": 3.2532905720086815,
+     "xgb_all": 3.2489213036713207,
+     "xgb_compact": 3.249979020914456,
+     "transformer": 3.260871925823458,
+     "clip_proposed": 3.2224180011722248,
+     "gru_bis": 3.2701294285044082
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.0375381308437648,
+      "ci": [
+       -0.048805733944842306,
+       -0.026232457669144064
+      ],
+      "share_patients_A_better": 0.6067073170731707
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.03422657974953952,
+      "ci": [
+       -0.04874594414278891,
+       -0.019745021143447665
+      ],
+      "share_patients_A_better": 0.586890243902439
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.04010095393085371,
+      "ci": [
+       -0.052003628262793915,
+       -0.02822431583330361
+      ],
+      "share_patients_A_better": 0.6234756097560976
+     },
+     "proposed - xgb_all": {
+      "diff": -0.03316886250640396,
+      "ci": [
+       -0.04790670191337577,
+       -0.018601643512483026
+      ],
+      "share_patients_A_better": 0.5823170731707317
+     },
+     "proposed - gru_bis": {
+      "diff": -0.0543769873394918,
+      "ci": [
+       -0.06904658192728648,
+       -0.040393860043519955
+      ],
+      "share_patients_A_better": 0.6189024390243902
+     }
+    }
+   },
+   "emergence": {
+    "windows": 2454,
+    "MAE": {
+     "proposed": 4.4047448387550165,
+     "gru_nogaps": 4.331845417970939,
+     "gru_all": 4.551985412199709,
+     "anesnet_all": 4.288241182621068,
+     "anesnet_compact": 4.273087473545214,
+     "xgb_all": 4.314243130578971,
+     "xgb_compact": 4.310854925328187,
+     "transformer": 4.560015824837906,
+     "clip_proposed": 4.385251895528357,
+     "gru_bis": 4.4336160415736465
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": 0.13165736520980145,
+      "ci": [
+       -0.1378560371522731,
+       0.5522992148092937
+      ],
+      "share_patients_A_better": 0.5959780621572212
+     },
+     "proposed - xgb_compact": {
+      "diff": 0.09388991342682905,
+      "ci": [
+       -0.15673492619795668,
+       0.47849971334836
+      ],
+      "share_patients_A_better": 0.5118829981718465
+     },
+     "proposed - anesnet_all": {
+      "diff": 0.11650365613394893,
+      "ci": [
+       -0.1527216568057088,
+       0.5340293339815626
+      ],
+      "share_patients_A_better": 0.5868372943327239
+     },
+     "proposed - xgb_all": {
+      "diff": 0.0905017081760441,
+      "ci": [
+       -0.16467794369080516,
+       0.48541948484713926
+      ],
+      "share_patients_A_better": 0.5301645338208409
+     },
+     "proposed - gru_bis": {
+      "diff": -0.028871202818630377,
+      "ci": [
+       -0.34054369343812546,
+       0.44356080387720165
+      ],
+      "share_patients_A_better": 0.6014625228519196
+     }
+    }
+   }
+  },
+  "propofol": {
+   "with": {
+    "proposed - anesnet_compact": {
+     "diff": -0.04295829736961495,
+     "ci": [
+      -0.06821486212992395,
+      -0.010777478022676826
+     ],
+     "share_patients_A_better": 0.6262425447316103
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.02978338481763712,
+     "ci": [
+      -0.05529958629166057,
+      0.00032303862259705496
+     ],
+     "share_patients_A_better": 0.5864811133200796
+    },
+    "proposed - xgb_all": {
+     "diff": -0.03257799529026586,
+     "ci": [
+      -0.05932283333042725,
+      -0.0008483327920469852
+     ],
+     "share_patients_A_better": 0.588469184890656
+    },
+    "proposed - gru_bis": {
+     "diff": -0.07988961736417109,
+     "ci": [
+      -0.10936231082823569,
+      -0.04452958840149517
+     ],
+     "share_patients_A_better": 0.6898608349900597
+    }
+   },
+   "without": {
+    "proposed - anesnet_compact": {
+     "diff": -0.02948372802910514,
+     "ci": [
+      -0.052226276888663464,
+      -0.006819181894325366
+     ],
+     "share_patients_A_better": 0.5838509316770186
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.03878437922720422,
+     "ci": [
+      -0.06254719597418279,
+      -0.014976423706145462
+     ],
+     "share_patients_A_better": 0.6273291925465838
+    },
+    "proposed - xgb_all": {
+     "diff": -0.03588454243769517,
+     "ci": [
+      -0.05933340218665175,
+      -0.012547024345930073
+     ],
+     "share_patients_A_better": 0.6211180124223602
+    },
+    "proposed - gru_bis": {
+     "diff": -0.0290405297870934,
+     "ci": [
+      -0.053146820551873815,
+      -0.00459744206191014
+     ],
+     "share_patients_A_better": 0.5900621118012422
+    }
+   }
+  },
+  "params": {
+   "anesnet_compact": 660769,
+   "clip_proposed": 677319
+  },
+  "seconds_per_run": {
+   "anesnet_compact": 68.15273599624634,
+   "clip_proposed": 118.90833201408387
+  }
+ },
+ "60": {
+  "MAE": {
+   "proposed": 3.7126060883751513,
+   "gru_nogaps": 3.7065363844910264,
+   "gru_all": 3.722082243173023,
+   "anesnet_all": 3.753697819395761,
+   "anesnet_compact": 3.7554285875041287,
+   "xgb_all": 3.7453044964129725,
+   "xgb_compact": 3.7458873528423906,
+   "transformer": 3.7549406828791896,
+   "clip_proposed": 3.707429922152261,
+   "gru_bis": 3.85905360179017
+  },
+  "RMSE": {
+   "proposed": 5.317857405547642,
+   "gru_nogaps": 5.308429642580179,
+   "gru_all": 5.326271198726374,
+   "anesnet_all": 5.402209344075775,
+   "anesnet_compact": 5.448802301650188,
+   "xgb_all": 5.3250918552247395,
+   "xgb_compact": 5.33221969463759,
+   "transformer": 5.375187685458754,
+   "clip_proposed": 5.300496595578847,
+   "gru_bis": 5.692078563961092
+  },
+  "MAE_sd_seeds": {
+   "proposed": 0.0052692423689389735,
+   "gru_nogaps": 0.004034358743684881,
+   "gru_all": 0.00486554239451333,
+   "anesnet_all": 0.005783582095275576,
+   "anesnet_compact": 0.007192272777647906,
+   "xgb_all": 0.0021027075468264505,
+   "xgb_compact": 0.0027919944216047944,
+   "transformer": 0.0067422756894409425,
+   "clip_proposed": 0.005024774516328171,
+   "gru_bis": 0.001901057136976046
+  },
+  "outside_0_100": {
+   "proposed": 0,
+   "gru_nogaps": 0,
+   "gru_all": 0,
+   "anesnet_all": 39,
+   "anesnet_compact": 26,
+   "xgb_all": 1,
+   "xgb_compact": 0,
+   "transformer": 0,
+   "clip_proposed": 0,
+   "gru_bis": 0
+  },
+  "MAE_outputs_clipped": {
+   "proposed": 3.7126060883751513,
+   "gru_nogaps": 3.7065363844910264,
+   "gru_all": 3.722082243173023,
+   "anesnet_all": 3.7530981184171637,
+   "anesnet_compact": 3.7533948402507105,
+   "xgb_all": 3.745303971358041,
+   "xgb_compact": 3.7458873528423906,
+   "transformer": 3.7549406828791896,
+   "clip_proposed": 3.707429922152261,
+   "gru_bis": 3.85905360179017
+  },
+  "paired": {
+   "proposed - gru_nogaps": {
+    "diff": 0.006069703884124465,
+    "ci": [
+     -0.002813902842395357,
+     0.016629372011211466
+    ],
+    "share_patients_A_better": 0.47416413373860183
+   },
+   "proposed - gru_all": {
+    "diff": -0.009476154797872489,
+    "ci": [
+     -0.022685685591009423,
+     0.0018458136753615546
+    ],
+    "share_patients_A_better": 0.560790273556231
+   },
+   "proposed - anesnet_all": {
+    "diff": -0.041091731020609826,
+    "ci": [
+     -0.06767641107422334,
+     -0.006713330431901323
+    ],
+    "share_patients_A_better": 0.6322188449848024
+   },
+   "proposed - anesnet_compact": {
+    "diff": -0.04282249912897775,
+    "ci": [
+     -0.06913542055728086,
+     -0.007657486688406091
+    ],
+    "share_patients_A_better": 0.6382978723404256
+   },
+   "proposed - xgb_all": {
+    "diff": -0.03269840803782184,
+    "ci": [
+     -0.05833972443435461,
+     0.0004060361445965015
+    ],
+    "share_patients_A_better": 0.5896656534954408
+   },
+   "proposed - xgb_compact": {
+    "diff": -0.03328126446723957,
+    "ci": [
+     -0.057968486496982746,
+     -0.0022281754575245107
+    ],
+    "share_patients_A_better": 0.5805471124620061
+   },
+   "proposed - transformer": {
+    "diff": -0.04233459450403898,
+    "ci": [
+     -0.055882889758492434,
+     -0.028457379589248277
+    ],
+    "share_patients_A_better": 0.668693009118541
+   },
+   "proposed - clip_proposed": {
+    "diff": 0.005176166222890121,
+    "ci": [
+     -0.00891862330813964,
+     0.01772327850209458
+    ],
+    "share_patients_A_better": 0.44072948328267475
+   },
+   "proposed - gru_bis": {
+    "diff": -0.1464475134150193,
+    "ci": [
+     -0.18025619107365273,
+     -0.10488631215901428
+    ],
+    "share_patients_A_better": 0.7264437689969605
+   }
+  },
+  "paired_same_input": {
+   "gru_nogaps - anesnet_compact": {
+    "diff": -0.048892203013102216,
+    "ci": [
+     -0.07320427365367059,
+     -0.016320512171009206
+    ],
+    "share_patients_A_better": 0.6306990881458967
+   },
+   "gru_nogaps - xgb_compact": {
+    "diff": -0.03935096835136404,
+    "ci": [
+     -0.06339667878496522,
+     -0.009096693242135797
+    ],
+    "share_patients_A_better": 0.5835866261398176
+   },
+   "anesnet_compact - anesnet_all": {
+    "diff": 0.0017307681083679198,
+    "ci": [
+     -0.009396600671126187,
+     0.013338280113748694
+    ],
+    "share_patients_A_better": 0.4878419452887538
+   },
+   "xgb_compact - xgb_all": {
+    "diff": 0.000582856429417734,
+    "ci": [
+     -0.005234645788797731,
+     0.006564739698997176
+    ],
+    "share_patients_A_better": 0.5121580547112462
+   },
+   "gru_nogaps - gru_all": {
+    "diff": -0.015545858681996955,
+    "ci": [
+     -0.02900054535485459,
+     -0.005271103721858943
+    ],
+    "share_patients_A_better": 0.5775075987841946
+   },
+   "clip_proposed - xgb_all": {
+    "diff": -0.03787457426071196,
+    "ci": [
+     -0.06636513478935135,
+     0.00020752487517437394
+    ],
+    "share_patients_A_better": 0.5927051671732523
+   },
+   "clip_proposed - gru_bis": {
+    "diff": -0.15162367963790943,
+    "ci": [
+     -0.18924419376252755,
+     -0.10505826493561378
+    ],
+    "share_patients_A_better": 0.7386018237082067
+   }
+  },
+  "phase": {
+   "induction": {
+    "windows": 1236,
+    "MAE": {
+     "proposed": 6.382503103978426,
+     "gru_nogaps": 6.432977361586487,
+     "gru_all": 6.333979283798859,
+     "anesnet_all": 6.93999910323751,
+     "anesnet_compact": 7.017613138118608,
+     "xgb_all": 6.596420709677885,
+     "xgb_compact": 6.513364869645498,
+     "transformer": 6.513488885577057,
+     "clip_proposed": 6.228173941701747,
+     "gru_bis": 6.831489343859231
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.6351100341401825,
+      "ci": [
+       -1.2310230748283943,
+       -0.07518088403942268
+      ],
+      "share_patients_A_better": 0.5305466237942122
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.13086176566707322,
+      "ci": [
+       -0.4639123273241394,
+       0.21210018822610074
+      ],
+      "share_patients_A_better": 0.4983922829581994
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.5574959992590851,
+      "ci": [
+       -1.099251448042005,
+       -0.04406731436667931
+      ],
+      "share_patients_A_better": 0.5369774919614148
+     },
+     "proposed - xgb_all": {
+      "diff": -0.21391760569945895,
+      "ci": [
+       -0.5391388480814288,
+       0.11669339086260264
+      ],
+      "share_patients_A_better": 0.5369774919614148
+     },
+     "proposed - gru_bis": {
+      "diff": -0.44898623988080594,
+      "ci": [
+       -1.0250743429937133,
+       0.15666063482816822
+      ],
+      "share_patients_A_better": 0.5627009646302251
+     }
+    }
+   },
+   "maintenance": {
+    "windows": 56088,
+    "MAE": {
+     "proposed": 3.563467959153905,
+     "gru_nogaps": 3.5558361222519843,
+     "gru_all": 3.5683260566827415,
+     "anesnet_all": 3.602537139771035,
+     "anesnet_compact": 3.603949690950659,
+     "xgb_all": 3.602300909229049,
+     "xgb_compact": 3.605883883995394,
+     "transformer": 3.5995232481610935,
+     "clip_proposed": 3.565840323661397,
+     "gru_bis": 3.691515033161835
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.04048173179675496,
+      "ci": [
+       -0.058609685489759006,
+       -0.022324596852699698
+      ],
+      "share_patients_A_better": 0.6341463414634146
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.04241592484148987,
+      "ci": [
+       -0.06014251527082201,
+       -0.025009253083465622
+      ],
+      "share_patients_A_better": 0.5838414634146342
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.0390691806171315,
+      "ci": [
+       -0.054242477167503474,
+       -0.022717043187055946
+      ],
+      "share_patients_A_better": 0.6189024390243902
+     },
+     "proposed - xgb_all": {
+      "diff": -0.03883295007514489,
+      "ci": [
+       -0.056573711487833404,
+       -0.020887725097929157
+      ],
+      "share_patients_A_better": 0.5670731707317073
+     },
+     "proposed - gru_bis": {
+      "diff": -0.12804707400793078,
+      "ci": [
+       -0.14952720469007777,
+       -0.10730174892069907
+      ],
+      "share_patients_A_better": 0.7164634146341463
+     }
+    }
+   },
+   "emergence": {
+    "windows": 2620,
+    "MAE": {
+     "proposed": 5.592858465937257,
+     "gru_nogaps": 5.596596681725888,
+     "gru_all": 5.729742720654903,
+     "anesnet_all": 5.4308352533005575,
+     "anesnet_compact": 5.405936941044931,
+     "xgb_all": 5.399576004843675,
+     "xgb_compact": 5.375347056206856,
+     "transformer": 5.725746378862221,
+     "clip_proposed": 5.503818713472089,
+     "gru_bis": 5.990887222290039
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": 0.1869215248923268,
+      "ci": [
+       -0.18767434946387654,
+       0.7409943700951354
+      ],
+      "share_patients_A_better": 0.5491949910554562
+     },
+     "proposed - xgb_compact": {
+      "diff": 0.21751140973040192,
+      "ci": [
+       -0.12536074109691556,
+       0.727278118867574
+      ],
+      "share_patients_A_better": 0.5026833631484794
+     },
+     "proposed - anesnet_all": {
+      "diff": 0.16202321263669983,
+      "ci": [
+       -0.22443551068102,
+       0.7394488067660974
+      ],
+      "share_patients_A_better": 0.5760286225402504
+     },
+     "proposed - xgb_all": {
+      "diff": 0.193282461093582,
+      "ci": [
+       -0.1643335586082716,
+       0.7391956578667053
+      ],
+      "share_patients_A_better": 0.5116279069767442
+     },
+     "proposed - gru_bis": {
+      "diff": -0.3980287563527809,
+      "ci": [
+       -0.8593577585457868,
+       0.2871581690879157
+      ],
+      "share_patients_A_better": 0.6815742397137746
+     }
+    }
+   }
+  },
+  "propofol": {
+   "with": {
+    "proposed - anesnet_compact": {
+     "diff": -0.03490748652751801,
+     "ci": [
+      -0.06960617160862585,
+      0.01219905360121807
+     ],
+     "share_patients_A_better": 0.6381709741550696
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.0348040209091098,
+     "ci": [
+      -0.06782659866730961,
+      0.0078085922773571985
+     ],
+     "share_patients_A_better": 0.5904572564612326
+    },
+    "proposed - xgb_all": {
+     "diff": -0.03204558429827077,
+     "ci": [
+      -0.06622716641984815,
+      0.01295455094468414
+     ],
+     "share_patients_A_better": 0.5944333996023857
+    },
+    "proposed - gru_bis": {
+     "diff": -0.16845963831456776,
+     "ci": [
+      -0.21262378048758396,
+      -0.11232748163253864
+     ],
+     "share_patients_A_better": 0.7594433399602386
+    }
+   },
+   "without": {
+    "proposed - anesnet_compact": {
+     "diff": -0.06228244364577731,
+     "ci": [
+      -0.0931430022894072,
+      -0.030819598238732978
+     ],
+     "share_patients_A_better": 0.639751552795031
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.029537397291848868,
+     "ci": [
+      -0.05819134055087674,
+      -0.0006036989630686985
+     ],
+     "share_patients_A_better": 0.5403726708074534
+    },
+    "proposed - xgb_all": {
+     "diff": -0.034303448281036535,
+     "ci": [
+      -0.06304482321706302,
+      -0.005781326607309791
+     ],
+     "share_patients_A_better": 0.577639751552795
+    },
+    "proposed - gru_bis": {
+     "diff": -0.09232824022989262,
+     "ci": [
+      -0.13017818936344147,
+      -0.05691014325344672
+     ],
+     "share_patients_A_better": 0.6211180124223602
+    }
+   }
+  },
+  "params": {
+   "anesnet_compact": 660769,
+   "clip_proposed": 677319
+  },
+  "seconds_per_run": {
+   "anesnet_compact": 69.53280267715454,
+   "clip_proposed": 121.0165099143982
+  }
+ },
+ "120": {
+  "MAE": {
+   "proposed": 4.757584889565194,
+   "gru_nogaps": 4.759830162476018,
+   "gru_all": 4.785083236604833,
+   "anesnet_all": 4.839255197610653,
+   "anesnet_compact": 4.842099023457442,
+   "xgb_all": 4.810312692322828,
+   "xgb_compact": 4.809461266780277,
+   "transformer": 4.838610030273475,
+   "clip_proposed": 4.74885500897197,
+   "gru_bis": 5.068844889312608
+  },
+  "RMSE": {
+   "proposed": 8.683124207311911,
+   "gru_nogaps": 8.690814701783738,
+   "gru_all": 8.713933534161956,
+   "anesnet_all": 8.802796963279631,
+   "anesnet_compact": 8.857379677891151,
+   "xgb_all": 8.630814558499576,
+   "xgb_compact": 8.682736157304731,
+   "transformer": 8.857507537773504,
+   "clip_proposed": 8.66026381857858,
+   "gru_bis": 9.125396868106467
+  },
+  "MAE_sd_seeds": {
+   "proposed": 0.0022379845147736093,
+   "gru_nogaps": 0.008310408828314913,
+   "gru_all": 0.009522999998263705,
+   "anesnet_all": 0.014131704236321527,
+   "anesnet_compact": 0.036186270161705524,
+   "xgb_all": 0.0057462134273307845,
+   "xgb_compact": 0.0023669942167468673,
+   "transformer": 0.011122592375093358,
+   "clip_proposed": 0.010139924616645103,
+   "gru_bis": 0.0027906166641014068
+  },
+  "outside_0_100": {
+   "proposed": 0,
+   "gru_nogaps": 0,
+   "gru_all": 0,
+   "anesnet_all": 67,
+   "anesnet_compact": 127,
+   "xgb_all": 1,
+   "xgb_compact": 0,
+   "transformer": 0,
+   "clip_proposed": 0,
+   "gru_bis": 0
+  },
+  "MAE_outputs_clipped": {
+   "proposed": 4.757584889565194,
+   "gru_nogaps": 4.759830162476018,
+   "gru_all": 4.785083236604833,
+   "anesnet_all": 4.838821112919899,
+   "anesnet_compact": 4.841032426691828,
+   "xgb_all": 4.810311749910151,
+   "xgb_compact": 4.809461266780277,
+   "transformer": 4.838610030273475,
+   "clip_proposed": 4.74885500897197,
+   "gru_bis": 5.068844889312608
+  },
+  "paired": {
+   "proposed - gru_nogaps": {
+    "diff": -0.0022452729108243235,
+    "ci": [
+     -0.013410936804361924,
+     0.009035555878687181
+    ],
+    "share_patients_A_better": 0.513677811550152
+   },
+   "proposed - gru_all": {
+    "diff": -0.02749834703963768,
+    "ci": [
+     -0.04802684048592003,
+     -0.011692975181544784
+    ],
+    "share_patients_A_better": 0.6109422492401215
+   },
+   "proposed - anesnet_all": {
+    "diff": -0.08167030804545809,
+    "ci": [
+     -0.10748565782859401,
+     -0.053037273959138896
+    ],
+    "share_patients_A_better": 0.6656534954407295
+   },
+   "proposed - anesnet_compact": {
+    "diff": -0.0845141338922486,
+    "ci": [
+     -0.1256251766616075,
+     -0.04645751461635834
+    ],
+    "share_patients_A_better": 0.6854103343465046
+   },
+   "proposed - xgb_all": {
+    "diff": -0.05272780275763498,
+    "ci": [
+     -0.08007172550130687,
+     -0.022403503810899155
+    ],
+    "share_patients_A_better": 0.5775075987841946
+   },
+   "proposed - xgb_compact": {
+    "diff": -0.05187637721508218,
+    "ci": [
+     -0.078338826699466,
+     -0.023427890144197196
+    ],
+    "share_patients_A_better": 0.5714285714285714
+   },
+   "proposed - transformer": {
+    "diff": -0.08102514070828107,
+    "ci": [
+     -0.10836950587297194,
+     -0.05917408183768784
+    ],
+    "share_patients_A_better": 0.6504559270516718
+   },
+   "proposed - clip_proposed": {
+    "diff": 0.008729880593225745,
+    "ci": [
+     -0.011560535087046757,
+     0.02453306433616371
+    ],
+    "share_patients_A_better": 0.43009118541033436
+   },
+   "proposed - gru_bis": {
+    "diff": -0.31125999974741336,
+    "ci": [
+     -0.3485546344874152,
+     -0.2740429833952751
+    ],
+    "share_patients_A_better": 0.817629179331307
+   }
+  },
+  "paired_same_input": {
+   "gru_nogaps - anesnet_compact": {
+    "diff": -0.08226886098142427,
+    "ci": [
+     -0.12447431358387692,
+     -0.04470208737140949
+    ],
+    "share_patients_A_better": 0.6519756838905775
+   },
+   "gru_nogaps - xgb_compact": {
+    "diff": -0.04963110430425786,
+    "ci": [
+     -0.07605924098329434,
+     -0.021717932731460807
+    ],
+    "share_patients_A_better": 0.574468085106383
+   },
+   "anesnet_compact - anesnet_all": {
+    "diff": 0.002843825846790506,
+    "ci": [
+     -0.028842447538764086,
+     0.041294843286488844
+    ],
+    "share_patients_A_better": 0.4817629179331307
+   },
+   "xgb_compact - xgb_all": {
+    "diff": -0.0008514255425527963,
+    "ci": [
+     -0.010390031239249796,
+     0.007791645954734929
+    ],
+    "share_patients_A_better": 0.48632218844984804
+   },
+   "gru_nogaps - gru_all": {
+    "diff": -0.02525307412881336,
+    "ci": [
+     -0.048647228207282726,
+     -0.008189915174000573
+    ],
+    "share_patients_A_better": 0.5851063829787234
+   },
+   "clip_proposed - xgb_all": {
+    "diff": -0.06145768335086072,
+    "ci": [
+     -0.0924229758468865,
+     -0.02174358922092379
+    ],
+    "share_patients_A_better": 0.6033434650455927
+   },
+   "clip_proposed - gru_bis": {
+    "diff": -0.3199898803406391,
+    "ci": [
+     -0.3627664406079895,
+     -0.2730435901349424
+    ],
+    "share_patients_A_better": 0.8343465045592705
+   }
+  },
+  "phase": {
+   "induction": {
+    "windows": 1047,
+    "MAE": {
+     "proposed": 8.151363388105246,
+     "gru_nogaps": 8.073570940806508,
+     "gru_all": 8.508336957477908,
+     "anesnet_all": 8.913593335957787,
+     "anesnet_compact": 8.87676474818072,
+     "xgb_all": 8.926019920341835,
+     "xgb_compact": 8.56498281411478,
+     "transformer": 8.448804339433467,
+     "clip_proposed": 8.206244874387666,
+     "gru_bis": 9.149620240146815
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.7254013600754761,
+      "ci": [
+       -1.3084173496964042,
+       -0.13991962561863938
+      ],
+      "share_patients_A_better": 0.5833333333333334
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.413619426009535,
+      "ci": [
+       -0.786848458298148,
+       -0.05511889549039874
+      ],
+      "share_patients_A_better": 0.5871212121212122
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.7622299478525426,
+      "ci": [
+       -1.3218710951845671,
+       -0.2371853646454749
+      ],
+      "share_patients_A_better": 0.6136363636363636
+     },
+     "proposed - xgb_all": {
+      "diff": -0.7746565322365896,
+      "ci": [
+       -1.2211359583909043,
+       -0.34380064678266087
+      ],
+      "share_patients_A_better": 0.5909090909090909
+     },
+     "proposed - gru_bis": {
+      "diff": -0.9982568520415713,
+      "ci": [
+       -1.7095431482236128,
+       -0.2698851296423452
+      ],
+      "share_patients_A_better": 0.625
+     }
+    }
+   },
+   "maintenance": {
+    "windows": 55846,
+    "MAE": {
+     "proposed": 4.160765860625833,
+     "gru_nogaps": 4.168388683209531,
+     "gru_all": 4.172288137404838,
+     "anesnet_all": 4.227160903772605,
+     "anesnet_compact": 4.227560712216031,
+     "xgb_all": 4.1861396540409,
+     "xgb_compact": 4.199452922227594,
+     "transformer": 4.222732201794309,
+     "clip_proposed": 4.155180699734972,
+     "gru_bis": 4.39941606153867
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.06679485159019644,
+      "ci": [
+       -0.10099159129350631,
+       -0.037713653022376566
+      ],
+      "share_patients_A_better": 0.649390243902439
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.03868706160176066,
+      "ci": [
+       -0.05960533460153591,
+       -0.01861051180319991
+      ],
+      "share_patients_A_better": 0.5472560975609756
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.06639504314677162,
+      "ci": [
+       -0.09116872474474112,
+       -0.04478802903586034
+      ],
+      "share_patients_A_better": 0.6341463414634146
+     },
+     "proposed - xgb_all": {
+      "diff": -0.025373793415066438,
+      "ci": [
+       -0.0465465575369563,
+       -0.004681897136792083
+      ],
+      "share_patients_A_better": 0.524390243902439
+     },
+     "proposed - gru_bis": {
+      "diff": -0.2386502009128353,
+      "ci": [
+       -0.2691697363802887,
+       -0.20945366150095518
+      ],
+      "share_patients_A_better": 0.7621951219512195
+     }
+    }
+   },
+   "emergence": {
+    "windows": 2973,
+    "MAE": {
+     "proposed": 14.739791281296274,
+     "gru_nogaps": 14.670884329792308,
+     "gru_all": 14.947573054570602,
+     "anesnet_all": 14.860969429259905,
+     "anesnet_compact": 14.920847079844496,
+     "xgb_all": 15.044369917560658,
+     "xgb_compact": 14.902115894013528,
+     "transformer": 15.094669531941856,
+     "clip_proposed": 14.651017567095353,
+     "gru_bis": 16.175089253394482
+    },
+    "paired": {
+     "proposed - anesnet_compact": {
+      "diff": -0.18105579854822193,
+      "ci": [
+       -0.48799744464326816,
+       0.19309915011615955
+      ],
+      "share_patients_A_better": 0.6026711185308848
+     },
+     "proposed - xgb_compact": {
+      "diff": -0.16232461271725673,
+      "ci": [
+       -0.46096413372940814,
+       0.2305119176736237
+      ],
+      "share_patients_A_better": 0.5358931552587646
+     },
+     "proposed - anesnet_all": {
+      "diff": -0.12117814796363265,
+      "ci": [
+       -0.4126321627812793,
+       0.23817313348632832
+      ],
+      "share_patients_A_better": 0.5876460767946577
+     },
+     "proposed - xgb_all": {
+      "diff": -0.30457863626438453,
+      "ci": [
+       -0.6159021665824099,
+       0.0996285822237334
+      ],
+      "share_patients_A_better": 0.5759599332220368
+     },
+     "proposed - gru_bis": {
+      "diff": -1.4352979720982109,
+      "ci": [
+       -1.8591397597836545,
+       -0.9065016299504157
+      ],
+      "share_patients_A_better": 0.7429048414023373
+     }
+    }
+   }
+  },
+  "propofol": {
+   "with": {
+    "proposed - anesnet_compact": {
+     "diff": -0.07244903236711543,
+     "ci": [
+      -0.1196106914173295,
+      -0.026323303752867722
+     ],
+     "share_patients_A_better": 0.6679920477137177
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.04283951612929237,
+     "ci": [
+      -0.07756279236628781,
+      -0.004664826318968989
+     ],
+     "share_patients_A_better": 0.5487077534791253
+    },
+    "proposed - xgb_all": {
+     "diff": -0.04229682689541382,
+     "ci": [
+      -0.07819366448784555,
+      -0.0021812453207471043
+     ],
+     "share_patients_A_better": 0.5487077534791253
+    },
+    "proposed - gru_bis": {
+     "diff": -0.36608669748440636,
+     "ci": [
+      -0.41517390417091377,
+      -0.3172175043021875
+     ],
+     "share_patients_A_better": 0.8409542743538767
+    }
+   },
+   "without": {
+    "proposed - anesnet_compact": {
+     "diff": -0.114185841834211,
+     "ci": [
+      -0.1613457655323483,
+      -0.07288396223701533
+     ],
+     "share_patients_A_better": 0.7329192546583851
+    },
+    "proposed - xgb_compact": {
+     "diff": -0.07410073250053854,
+     "ci": [
+      -0.10755947964384405,
+      -0.04189103285906231
+     ],
+     "share_patients_A_better": 0.6335403726708074
+    },
+    "proposed - xgb_all": {
+     "diff": -0.07838070494736928,
+     "ci": [
+      -0.11454957255026038,
+      -0.04358341259091405
+     ],
+     "share_patients_A_better": 0.6583850931677019
+    },
+    "proposed - gru_bis": {
+     "diff": -0.1764246849110276,
+     "ci": [
+      -0.2184918709432597,
+      -0.13585742260226724
+     ],
+     "share_patients_A_better": 0.7391304347826086
+    }
+   }
+  },
+  "params": {
+   "anesnet_compact": 660769,
+   "clip_proposed": 191847
+  },
+  "seconds_per_run": {
+   "anesnet_compact": 74.84581661224365,
+   "clip_proposed": 114.93992099761962
+  }
+ },
+ "tuned": {
+  "gru": {
+   "30": {
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.0
+   },
+   "60": {
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.15
+   },
+   "120": {
+    "width": 48,
+    "lr": 0.002,
+    "dropout": 0.0
+   }
+  },
+  "bis": {
+   "30": {
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.0
+   },
+   "60": {
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.0
+   },
+   "120": {
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.0
+   }
+  },
+  "transformer": {
+   "30": {
+    "width": 96,
+    "lr": 0.001,
+    "dropout": 0.0
+   },
+   "60": {
+    "width": 96,
+    "lr": 0.001,
+    "dropout": 0.0
+   },
+   "120": {
+    "width": 48,
+    "lr": 0.002,
+    "dropout": 0.15
+   }
+  },
+  "anesnet": {
+   "30": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.001
+   },
+   "60": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.001
+   },
+   "120": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.001
+   }
+  },
+  "anesnet_compact": {
+   "30": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.002
+   },
+   "60": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.001
+   },
+   "120": {
+    "depth": 7,
+    "mult": 4,
+    "lr": 0.002
+   }
+  },
+  "xgb": {
+   "30": {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   },
+   "60": {
+    "max_depth": 8,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   },
+   "120": {
+    "max_depth": 8,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   }
+  },
+  "xgb_compact": {
+   "30": {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   },
+   "60": {
+    "max_depth": 8,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   },
+   "120": {
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "objective": "reg:absoluteerror"
+   }
+  }
+ }
+}

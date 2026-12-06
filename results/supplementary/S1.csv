@@ -1,0 +1,13 @@
+﻿Characteristic,"Included (n = 4,501)","Excluded, required track missing (n = 1,839)","Excluded, no quality-passed target (n = 47)"
+"Age, years, mean (SD)",58.2 (14.2),55.1 (16.4),57.1 (17.4)
+"Male, %",51.5,48.7,61.7
+"Body-mass index, kg/m², mean (SD)",23.3 (3.6),23.2 (3.7),23.6 (4.3)
+"Anesthesia duration, h, median (IQR)",3.3 (2.2 to 4.7),2.1 (1.5 to 3.3),1.9 (1.4 to 2.9)
+"Emergency operation, %",9.2,19.5,17.0
+"General anesthesia, n","4,461","1,564",17
+"Spinal anesthesia, n",4,257,12
+"Sedation and analgesia, n",36,18,18
+"General surgery, n","3,415","1,474",40
+"Thoracic surgery, n",903,202,6
+"Gynecology, n",108,121,1
+"Urology, n",75,42,0

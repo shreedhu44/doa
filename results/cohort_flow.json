@@ -1,0 +1,179 @@
+{
+ "vitaldb_cases": 6388,
+ "with_required_tracks": 4549,
+ "built": 4548,
+ "with_valid_window": 4501,
+ "no_valid_window": 47,
+ "drug_data": {
+  "all": {
+   "remifentanil only": 1186,
+   "propofol+remifentanil": 3287,
+   "no pump data": 27,
+   "propofol only": 1
+  },
+  "train": {
+   "remifentanil only": 856,
+   "propofol+remifentanil": 2281,
+   "no pump data": 19,
+   "propofol only": 1
+  },
+  "val": {
+   "propofol+remifentanil": 491,
+   "remifentanil only": 172,
+   "no pump data": 4
+  },
+  "test": {
+   "remifentanil only": 158,
+   "propofol+remifentanil": 515,
+   "no pump data": 4
+  }
+ },
+ "volatile_track_by_group": {
+  "remifentanil only": [
+   1180,
+   1186
+  ],
+  "no pump data": [
+   27,
+   27
+  ],
+  "propofol only": [
+   1,
+   1
+  ],
+  "propofol+remifentanil": [
+   3276,
+   3287
+  ]
+ },
+ "ane_type": {
+  "remifentanil only": {
+   "General": 1186
+  },
+  "no pump data": {
+   "General": 27
+  },
+  "propofol only": {
+   "General": 1
+  },
+  "propofol+remifentanil": {
+   "General": 3247,
+   "Sedationalgesia": 36,
+   "Spinal": 4
+  }
+ },
+ "fallback": {
+  "rftn50_only": 64,
+  "both_rftn_rate_tracks": 0,
+  "hr_both": 0,
+  "hr_alt_only": 0,
+  "map_both": 2418,
+  "map_alt_only": 1639
+ },
+ "included": {
+  "n": 4501,
+  "age": [
+   58.17307265052211,
+   14.249422057490776
+  ],
+  "male": 0.5149966674072428,
+  "bmi": [
+   23.28715840924239,
+   3.5733416972902305
+  ],
+  "anesthesia_h": [
+   3.3333333333333335,
+   2.1666666663888887,
+   4.666666666666667
+  ],
+  "ane_type": {
+   "General": 4461,
+   "Sedationalgesia": 36,
+   "Spinal": 4
+  },
+  "department": {
+   "General surgery": 3415,
+   "Thoracic surgery": 903,
+   "Gynecology": 108,
+   "Urology": 75
+  },
+  "emergency": 0.09220173294823372
+ },
+ "excluded_missing_tracks": {
+  "n": 1839,
+  "age": [
+   55.14410005437738,
+   16.356759955447323
+  ],
+  "male": 0.4866775421424687,
+  "bmi": [
+   23.249265905383357,
+   3.726067113352831
+  ],
+  "anesthesia_h": [
+   2.0833333333333335,
+   1.4833333333333334,
+   3.316666666666667
+  ],
+  "ane_type": {
+   "General": 1564,
+   "Spinal": 257,
+   "Sedationalgesia": 18
+  },
+  "department": {
+   "General surgery": 1474,
+   "Thoracic surgery": 202,
+   "Gynecology": 121,
+   "Urology": 42
+  },
+  "emergency": 0.1952147906470908
+ },
+ "excluded_no_valid_window": {
+  "n": 47,
+  "age": [
+   57.148936170212764,
+   17.429467251052174
+  ],
+  "male": 0.6170212765957447,
+  "bmi": [
+   23.582978723404253,
+   4.267956766064309
+  ],
+  "anesthesia_h": [
+   1.9333333333333333,
+   1.4166666666666667,
+   2.8583333333333334
+  ],
+  "ane_type": {
+   "Spinal": 12,
+   "General": 17,
+   "Sedationalgesia": 18
+  },
+  "department": {
+   "General surgery": 40,
+   "Thoracic surgery": 6,
+   "Gynecology": 1
+  },
+  "emergency": 0.1702127659574468
+ },
+ "not_built": [
+  6122
+ ],
+ "excluded_missing_group": {
+  "bis": 521,
+  "eeg": 517,
+  "ecg": 33,
+  "spo2": 1,
+  "bp": 7,
+  "drug": 1544
+ },
+ "sequential_exclusion": {
+  "bis": 521,
+  "eeg": 0,
+  "drug": 1295,
+  "ecg": 22,
+  "spo2": 0,
+  "bp": 1
+ },
+ "after_sequence": 4549
+}

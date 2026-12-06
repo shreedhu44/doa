@@ -38,16 +38,23 @@ def forward_fill(a):
     return np.nan_to_num(a)
 
 
-def assemble_channels(read):
-    """Aligned 1 Hz arrays of a recording. `read(tracks, interval)` returns a (rows, tracks) array."""
+def assemble_channels(read, whole_record_fallback=False):
+    """Aligned 1 Hz arrays of a recording. `read(tracks, interval)` returns a (rows, tracks) array.
+
+    A channel with two candidate tracks takes, at every second, the first track unless that track has not delivered any
+    record up to that second, in which case the second track is used; this needs no knowledge of later records.
+    whole_record_fallback=True instead uses the second track only if the first is empty for the whole recording."""
     arr = read([C.TRACK_BIS, C.TRACK_SQI] + [tracks[0] for tracks, _ in C.NUMERIC], 1)
     num = np.full((len(arr), len(C.NUMERIC)), np.nan, np.float32)
     for j, (tracks, _) in enumerate(C.NUMERIC):
         x = arr[:, 2 + j]
-        if np.all(np.isnan(x)) and len(tracks) > 1:
-            alt = read([tracks[1]], 1)
-            if len(alt) >= len(arr):
-                x = alt[:len(arr), 0]
+        if len(tracks) > 1:
+            alt = read([tracks[1]], 1)[:len(arr), 0]
+            alt = np.r_[alt, np.full(len(arr) - len(alt), np.nan)]
+            if whole_record_fallback:
+                x = alt if np.all(np.isnan(x)) else x
+            else:
+                x = np.where(np.cumsum(~np.isnan(x)) > 0, x, alt)
         num[:, j] = x
     eeg = eeg_features(read([C.TRACK_EEG], 1.0 / C.EEG_FS)[:, 0])
     T = min(len(arr), len(eeg))

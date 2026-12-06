@@ -1,0 +1,7 @@
+﻿Forecast origins,Cases,Origins,Inputs used,Other channels,Forecasts and quantiles
+Spread over the 10 s grid,23,138,0,0,0
+Runs of 20 consecutive seconds,23,460,0,0,0
+"Inside, at the end of and 30 s after a BIS dropout of at least 60 s",9,34,0,0,0
+First complete window of the recording,10,10,0,0,0
+"All origins (30, 60 and 120 s)",23,642,0,0,0
+Negative control: non-causal forward-backward filter,4,107,68.4,17.5,16.5

@@ -95,12 +95,14 @@ class PoolingMLP(nn.Module):
 
 
 class AdaptedAnesNet(nn.Module):
-    """1-D CNN with batch normalization and max pooling after AnesNet, on the 17 channels used here."""
+    """1-D CNN with batch normalization and max pooling after AnesNet, on the channels of the given input groups."""
     WIDTHS = {4: (8, 16, 32, 64), 7: (8, 16, 32, 32, 16, 16, 8)}
 
-    def __init__(self, depth=7, mult=4):
+    def __init__(self, depth=7, mult=4, inputs=("bis", "hemo", "drug", "eeg")):
         super().__init__()
-        layers, c = [], C.N_NUM + C.N_EEG
+        self.sel = [c for g in ("bis", "hemo", "drug") if g in inputs for c in C.GROUPS[g]]
+        self.use_eeg = "eeg" in inputs
+        layers, c = [], len(self.sel) + C.N_EEG * self.use_eeg
         for i, w in enumerate(self.WIDTHS[depth]):
             k = 10 if i == 0 else 16
             layers += [nn.ConstantPad1d(((k - 1) // 2, k // 2), 0.0), Conv1d(c, w * mult, k),
@@ -109,7 +111,8 @@ class AdaptedAnesNet(nn.Module):
         self.net, self.fc = nn.Sequential(*layers), nn.Linear(c, 1)
 
     def forward(self, eeg, num):
-        h = self.net(torch.cat([num, eeg], -1).transpose(1, 2)).mean(-1)
+        x = num[:, :, self.sel]
+        h = self.net((torch.cat([x, eeg], -1) if self.use_eeg else x).transpose(1, 2)).mean(-1)
         return self.fc(h).squeeze(-1), torch.zeros(len(h), 4, device=h.device), None
 
 
@@ -123,5 +126,5 @@ def build(cfg):
     if kind == "mlp":
         return PoolingMLP(cfg["width"], dropout=cfg["dropout"])
     if kind == "anesnet":
-        return AdaptedAnesNet(cfg["depth"], cfg["mult"])
+        return AdaptedAnesNet(cfg["depth"], cfg["mult"], cfg["inputs"])
     raise ValueError(kind)

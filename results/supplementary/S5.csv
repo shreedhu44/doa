@@ -1,0 +1,25 @@
+﻿Horizon,Windows,Model,"MAE, all windows","MAE, target passes the rule","MAE, target fails the rule"
+30 s,"59,942; 58,676 pass (97.9%)",Proposed,3.347,3.223,9.10
+,,XGBoost,3.381,3.264,8.78
+,,BIS-history-only GRU,3.413,3.290,9.11
+,,Persistence,3.829,3.695,10.06
+,,Proposed − XGBoost,−0.034 (−0.054 to −0.010),−0.041 (−0.061 to −0.018),
+,,Proposed − BIS-history-only,−0.065 (−0.088 to −0.039),−0.066 (−0.088 to −0.040),
+120 s,"59,922; 58,039 pass (96.9%)",Proposed,4.758,4.205,21.79
+,,XGBoost,4.810,4.269,21.49
+,,BIS-history-only GRU,5.069,4.529,21.72
+,,Persistence,5.752,5.207,22.54
+,,Proposed − XGBoost,−0.053 (−0.080 to −0.022),−0.064 (−0.092 to −0.033),
+,,Proposed − BIS-history-only,−0.311 (−0.349 to −0.274),−0.324 (−0.362 to −0.285),
+"30 s, own-horizon cohort","60,000 (97.8% also in the 60 s index)",Proposed,,3.226,
+,,XGBoost,,3.268,
+,,BIS-history-only GRU,,3.297,
+,,Persistence,,3.686,
+,,Proposed − XGBoost,,−0.042 (−0.061 to −0.021),
+,,Proposed − BIS-history-only,,−0.072 (−0.094 to −0.049),
+"120 s, own-horizon cohort","60,000 (97.2% also in the 60 s index)",Proposed,,4.262,
+,,XGBoost,,4.320,
+,,BIS-history-only GRU,,4.576,
+,,Persistence,,5.371,
+,,Proposed − XGBoost,,−0.058 (−0.084 to −0.033),
+,,Proposed − BIS-history-only,,−0.314 (−0.353 to −0.275),

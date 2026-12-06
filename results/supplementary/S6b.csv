@@ -1,0 +1,8 @@
+﻿Input condition in the window,Windows,Patients,"MAE, proposed","MAE, XGBoost","MAE, BIS-history-only","Coverage, %",Mean width
+all,"60,000",658,3.71,3.75,3.86,95.5,19.8
+BIS input unchanged ≥ 30 s,367,224,8.07,8.24,10.22,90.4,33.8
+SQI < 50 for ≥ 30 of last 60 s,"1,404",483,5.83,6.00,6.83,94.4,28.2
+no valid BIS for ≥ 30 of last 60 s,45,32,6.26,7.09,7.72,95.6,32.8
+EEG power outside training range,"7,366",648,4.27,4.31,4.50,95.1,22.1
+any of these,"8,366",650,4.38,4.43,4.65,95.0,22.6
+none of these,"51,634",658,3.61,3.63,3.73,95.6,19.3

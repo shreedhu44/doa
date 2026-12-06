@@ -30,6 +30,8 @@ class WindowStore:
 
     def set_stats(self, stats):
         self.s = {k: torch.from_numpy(v).to(DEV) for k, v in stats.items()}
+        if "lo" in self.s:                                   # clip numeric channels to the training range
+            self.num = torch.minimum(torch.maximum(self.num, self.s["lo"]), self.s["hi"])
 
     def batch(self, start, last=None):
         """Standardized (eeg, num). `last` maps an input group to the last observed row of every window;

@@ -68,25 +68,41 @@ def calibration_sample(d, split, H):
     return targets(d, subsample(split["val"], 25_000, 12), H)
 
 
-def channel_stats(d, train_cases, key):
-    """Mean and SD of every channel over the training cases (2 million random seconds)."""
-    f = C.RUNS / f"stats_{key}.npz"
+def channel_stats(d, train_cases, key, clip=False):
+    """Mean and SD of every channel over the training cases (2 million random seconds).
+
+    clip=True also returns limits (0.01 and 99.99 percentiles of the numeric channels) and computes the statistics
+    after clipping to them, so that isolated corrupt records do not determine the scale of a channel."""
+    f = C.RUNS / f"stats_{key}{'_clip' if clip else ''}.npz"
     if not f.exists():
         rows = np.where(np.isin(d["CASE"], train_cases))[0]
         if len(rows) > 2_000_000:
             rows = np.random.RandomState(0).choice(rows, 2_000_000, replace=False)
         rows = np.sort(rows)
         n, e = d["NUM"][rows], d["EEG"][rows]
+        lim = {}
+        if clip:
+            lim = {"lo": np.percentile(n, 0.01, axis=0), "hi": np.percentile(n, 99.99, axis=0)}
+            n = np.clip(n, lim["lo"], lim["hi"])
         np.savez(f, nmu=n.mean(0, dtype=np.float64), nsd=n.std(0, dtype=np.float64) + 1e-6,
-                 emu=e.mean(0, dtype=np.float64), esd=e.std(0, dtype=np.float64) + 1e-6)
+                 emu=e.mean(0, dtype=np.float64), esd=e.std(0, dtype=np.float64) + 1e-6, **lim)
     z = np.load(f)
-    return {k: z[k].astype(np.float32) for k in ("nmu", "nsd", "emu", "esd")}
+    return {k: z[k].astype(np.float32) for k in z.files}
 
 
 def summary_features(num, eeg):
     """54 features of raw windows (n, W, channels) for the tree-based and classical models."""
     return np.concatenate([num.mean(1), num.std(1), num[:, -1], num[:, -1] - num[:, 0],
                            eeg.mean(1), eeg[:, -1]], axis=1).astype(np.float32)
+
+
+def feature_columns(inputs):
+    """Columns of the 54 summary features that belong to the given input groups."""
+    num = [c for g in ("bis", "hemo", "drug") if g in inputs for c in C.GROUPS[g]]
+    cols = [k * C.N_NUM + c for k in range(4) for c in num]
+    if "eeg" in inputs:
+        cols += [4 * C.N_NUM + k for k in range(2 * C.N_EEG)]
+    return sorted(cols)
 
 
 def window_features(d, starts, chunk=10_000):

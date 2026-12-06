@@ -1,0 +1,4 @@
+﻿Model,Settings searched,Budget
+Proposed GRU; BIS-history-only GRU; Transformer,"Width 48 or 96; learning rate 0.0005, 0.001 or 0.002; dropout 0 or 0.15","12 epochs on 60,000 training windows; the epoch or the average of epochs with the lowest validation MAE is kept"
+"Adapted AnesNet (all inputs; BIS, EEG and drugs)","4 or 7 layers; channel multiplier 1 or 4; learning rate 0.0005, 0.001 or 0.002",As above
+"XGBoost (54 features; 34 BIS, EEG and drug features)","Depth 4, 6 or 8; learning rate 0.02 or 0.05; absolute-error or squared-error loss","Up to 6,000 trees on 150,000 training windows, stopped after 40 rounds without improvement of the validation MAE"
